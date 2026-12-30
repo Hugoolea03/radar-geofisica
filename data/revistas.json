@@ -1,0 +1,5284 @@
+[
+ {
+  "nombre": "AAPG Bulletin",
+  "openalex_id": "S144020083",
+  "issn_l": "0149-1423",
+  "issns": [
+   "0149-1423",
+   "1522-1423",
+   "1558-9153"
+  ],
+  "editorial": "American Association of Petroleum Geologists",
+  "sociedad": "AAPG",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 51239,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad",
+   "Scholar Metrics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Acque Sotterranee - Italian Journal of Groundwater",
+  "openalex_id": "S4210221499",
+  "issn_l": "1828-454X",
+  "issns": [
+   "1828-454X",
+   "2280-6458"
+  ],
+  "editorial": "PAGEPress (Italy)",
+  "sociedad": "Associazione Acque Sotterranee",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 592,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Acta Geodaetica et Geophysica",
+  "openalex_id": "S4210181236",
+  "issn_l": "2213-5812",
+  "issns": [
+   "2213-5812",
+   "2213-5820"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 513,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Acta Geodynamica et Geomaterialia",
+  "openalex_id": "S2498571707",
+  "issn_l": "1214-9705",
+  "issns": [
+   "1214-9705",
+   "2336-4351"
+  ],
+  "editorial": "Institute of Rock Structure and Mechanics",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 515,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Acta Geologica Slovaca",
+  "openalex_id": "S4306500345",
+  "issn_l": "1338-0044",
+  "issns": [
+   "1338-0044",
+   "1338-5674"
+  ],
+  "editorial": "Comenius University in Bratislava",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 160,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2021); cobertura incompleta"
+ },
+ {
+  "nombre": "Acta Geophysica",
+  "openalex_id": "S45042403",
+  "issn_l": "0001-5725",
+  "issns": [
+   "0001-5725",
+   "1895-6572",
+   "1895-7455"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2849,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Acta Seismologica Sinica",
+  "openalex_id": "S135168741",
+  "issn_l": "0253-3782",
+  "issns": [
+   "0253-3782",
+   "1000-9116",
+   "1993-1344"
+  ],
+  "editorial": "Springer Nature",
+  "sociedad": "Seismological Society of China",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1880,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2015); cobertura incompleta"
+ },
+ {
+  "nombre": "Advances in Earth Science",
+  "openalex_id": "S2764999158",
+  "issn_l": "1001-8166",
+  "issns": [
+   "1001-8166"
+  ],
+  "editorial": "Earth Sciences Department of the National Natural Science Foundation of China",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2242,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2021); cobertura incompleta"
+ },
+ {
+  "nombre": "Advances in Geo-Energy Research",
+  "openalex_id": "S4210176496",
+  "issn_l": "2207-9963",
+  "issns": [
+   "2207-9963",
+   "2208-598X"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 656,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Advances in Meteorology",
+  "openalex_id": "S19799837",
+  "issn_l": "1687-9309",
+  "issns": [
+   "1687-9309",
+   "1687-9317"
+  ],
+  "editorial": "Hindawi Publishing Corporation",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1690,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Advances in Science and Research",
+  "openalex_id": "S170509739",
+  "issn_l": "1992-0628",
+  "issns": [
+   "1992-0628",
+   "1992-0636"
+  ],
+  "editorial": "Copernicus Publications",
+  "sociedad": "EMS",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 446,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Advances in Space Research",
+  "openalex_id": "S113313948",
+  "issn_l": "0273-1177",
+  "issns": [
+   "0273-1177",
+   "1879-1948"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 27857,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "AGU Advances",
+  "openalex_id": "S4210240585",
+  "issn_l": "2576-604X",
+  "issns": [
+   "2576-604X"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 534,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Águas Subterrâneas",
+  "openalex_id": "S4210238496",
+  "issn_l": "0101-7004",
+  "issns": [
+   "0101-7004",
+   "2179-9784"
+  ],
+  "editorial": "Associação Brasileira de Águas Subterrâneas",
+  "sociedad": "ABAS",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 689,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "American Mineralogist",
+  "openalex_id": "S80733542",
+  "issn_l": "0003-004X",
+  "issns": [
+   "0003-004X",
+   "1945-3027"
+  ],
+  "editorial": "Mineralogical Society of America",
+  "sociedad": "Mineralogical Society of America",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 14673,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Andean Geology",
+  "openalex_id": "S78534000",
+  "issn_l": "0718-7092",
+  "issns": [
+   "0718-7092",
+   "0718-7106"
+  ],
+  "editorial": "National Geology and Mining Service",
+  "sociedad": "",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 901,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Chile (SERNAGEOMIN)"
+ },
+ {
+  "nombre": "Annales Geophysicae",
+  "openalex_id": "S63956823",
+  "issn_l": "0992-7689",
+  "issns": [
+   "0992-7689",
+   "1432-0576"
+  ],
+  "editorial": "Copernicus Publications",
+  "sociedad": "EGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 6033,
+  "enfoque": "principal",
+  "en_listas": [
+   "Sociedad",
+   "OpenAlex"
+  ],
+  "nota": "Física espacial y atmosférica"
+ },
+ {
+  "nombre": "Annals of Geophysics",
+  "openalex_id": "S207841149",
+  "issn_l": "0365-2556",
+  "issns": [
+   "0365-2556",
+   "1593-5213",
+   "2037-416X"
+  ],
+  "editorial": "National Institute of Geophysics and Volcanology",
+  "sociedad": "INGV",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 3717,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Applied Computing and Geosciences",
+  "openalex_id": "S4210236406",
+  "issn_l": "2590-1974",
+  "issns": [
+   "2590-1974"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 372,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Applied Geophysics",
+  "openalex_id": "S166338752",
+  "issn_l": "1672-7975",
+  "issns": [
+   "1672-7975",
+   "1993-0658"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "Chinese Geophysical Society",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1556,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Aquatic Geochemistry",
+  "openalex_id": "S53129422",
+  "issn_l": "1380-6165",
+  "issns": [
+   "1380-6165",
+   "1573-1421"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 673,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Arabian Journal of Geosciences",
+  "openalex_id": "S38407038",
+  "issn_l": "1866-7511",
+  "issns": [
+   "1866-7511",
+   "1866-7538"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "Saudi Society for Geosciences",
+  "region": "Medio Oriente",
+  "acceso_abierto": false,
+  "trabajos_openalex": 12427,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Archaeological Prospection",
+  "openalex_id": "S180658431",
+  "issn_l": "1075-2196",
+  "issns": [
+   "1075-2196",
+   "1099-0763"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1282,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Prospección geofísica arqueológica (GPR, magnetometría)"
+ },
+ {
+  "nombre": "Artificial Intelligence in Geosciences",
+  "openalex_id": "S4210202500",
+  "issn_l": "2666-5441",
+  "issns": [
+   "2666-5441"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 229,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "KeAi; IA aplicada a geociencias y geofísica"
+ },
+ {
+  "nombre": "ASEG Extended Abstracts",
+  "openalex_id": "S4210184077",
+  "issn_l": "2202-0586",
+  "issns": [
+   "2202-0586"
+  ],
+  "editorial": "Taylor & Francis",
+  "sociedad": "ASEG",
+  "region": "Oceanía",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3170,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Resúmenes extendidos de congreso ASEG"
+ },
+ {
+  "nombre": "Astronomy and Geophysics",
+  "openalex_id": "S139349145",
+  "issn_l": "1366-8781",
+  "issns": [
+   "1366-8781",
+   "1468-4004"
+  ],
+  "editorial": "Oxford University Press",
+  "sociedad": "RAS",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 5689,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Australian Journal of Earth Sciences",
+  "openalex_id": "S55736957",
+  "issn_l": "0812-0099",
+  "issns": [
+   "0812-0099",
+   "1440-0952"
+  ],
+  "editorial": "Taylor & Francis",
+  "sociedad": "Geological Society of Australia",
+  "region": "Oceanía",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2877,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Azerbaijan Geologist",
+  "openalex_id": "",
+  "issn_l": "2410-4264",
+  "issns": [
+   "2410-4264"
+  ],
+  "editorial": "Azerbaijan Society of Petroleum Geologists",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 0,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "no encontrada en OpenAlex"
+ },
+ {
+  "nombre": "Basin Research",
+  "openalex_id": "S36808561",
+  "issn_l": "0950-091X",
+  "issns": [
+   "0950-091X",
+   "1365-2117"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "EAGE / IAS",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1945,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Boletín de Geología",
+  "openalex_id": "S4210191948",
+  "issn_l": "0120-0283",
+  "issns": [
+   "0120-0283",
+   "2145-8553"
+  ],
+  "editorial": "Industrial University of Santander",
+  "sociedad": "",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 306,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Universidad Industrial de Santander"
+ },
+ {
+  "nombre": "Boletín de la Sociedad Geológica Mexicana",
+  "openalex_id": "S4210173444",
+  "issn_l": "1405-3322",
+  "issns": [
+   "1405-3322"
+  ],
+  "editorial": "Sociedad Geológica Mexicana",
+  "sociedad": "Sociedad Geológica Mexicana",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1642,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Boletín Geológico",
+  "openalex_id": "S4210210499",
+  "issn_l": "0120-1425",
+  "issns": [
+   "0120-1425",
+   "2711-1318"
+  ],
+  "editorial": "Colombian Geological Survey",
+  "sociedad": "Servicio Geológico Colombiano",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 348,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Brazilian Journal of Geology",
+  "openalex_id": "S2764704144",
+  "issn_l": "2317-4692",
+  "issns": [
+   "2317-4692",
+   "2317-4889"
+  ],
+  "editorial": "Sociedade Brasileira de Geologia",
+  "sociedad": "Sociedade Brasileira de Geologia",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1621,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Brazilian Journal of Geophysics (Revista Brasileira de Geofísica)",
+  "openalex_id": "S4387282678",
+  "issn_l": "2764-8044",
+  "issns": [
+   "0102-261X",
+   "1809-4511",
+   "2764-8044"
+  ],
+  "editorial": "Sociedade Brasileira de Geofisica",
+  "sociedad": "SBGf",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 836,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": "registro OpenAlex activo; el antiguo (Revista Brasileira de Geofísica, S4210226765) dejó de actualizarse en 2020"
+ },
+ {
+  "nombre": "Bulletin of Earthquake Engineering",
+  "openalex_id": "S144568777",
+  "issn_l": "1570-761X",
+  "issns": [
+   "1570-761X",
+   "1573-1456"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "EAEE",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3744,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Bulletin of Geological Science and Technology",
+  "openalex_id": "S4306546404",
+  "issn_l": "2096-8523",
+  "issns": [
+   "2096-8523"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 89,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2020); cobertura incompleta"
+ },
+ {
+  "nombre": "Bulletin of Geophysics and Oceanography (Bollettino di Geofisica Teorica ed Applicata)",
+  "openalex_id": "S123935333",
+  "issn_l": "0006-6729",
+  "issns": [
+   "0006-6729",
+   "2239-5695",
+   "2785-2970",
+   "2785-339X"
+  ],
+  "editorial": "Istituto Nazionale di Oceanografia e di Geofisica Sperimentale",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 95,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "Coincidencia por nombre en OpenAlex (registro sin ISSN); OpenAlex sin trabajos 2025-2026 (último año con datos: 2021); cobertura incompleta"
+ },
+ {
+  "nombre": "Bulletin of Kamchatka Regional Association Educational-Scientific Center. Earth Sciences",
+  "openalex_id": "S4210181459",
+  "issn_l": "1816-5524",
+  "issns": [
+   "1816-5524",
+   "1816-5532"
+  ],
+  "editorial": "Institute of Volcanology and Seismology",
+  "sociedad": "Institute of Volcanology and Seismology FEB RAS",
+  "region": "Rusia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 820,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Bulletin of the Mineral Research and Exploration",
+  "openalex_id": "S2764768273",
+  "issn_l": "0026-4563",
+  "issns": [
+   "0026-4563",
+   "1304-334X"
+  ],
+  "editorial": "General Directorate of Mineral Research and Exploration",
+  "sociedad": "MTA",
+  "region": "Medio Oriente",
+  "acceso_abierto": true,
+  "trabajos_openalex": 695,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Turquía (MTA)"
+ },
+ {
+  "nombre": "Bulletin of the Seismological Society of America",
+  "openalex_id": "S59098468",
+  "issn_l": "0037-1106",
+  "issns": [
+   "0037-1106",
+   "1943-3573"
+  ],
+  "editorial": "Seismological Society of America",
+  "sociedad": "SSA",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 13295,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Bulletin of Volcanology",
+  "openalex_id": "S93545210",
+  "issn_l": "0258-8900",
+  "issns": [
+   "0258-8900",
+   "1432-0819"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "IAVCEI",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 4669,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Butsuri-Tansa (Geophysical Exploration, SEGJ)",
+  "openalex_id": "S204400551",
+  "issn_l": "0912-7984",
+  "issns": [
+   "0912-7984",
+   "1881-4824"
+  ],
+  "editorial": "",
+  "sociedad": "SEGJ",
+  "region": "Asia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 509,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Society of Exploration Geophysicists of Japan"
+ },
+ {
+  "nombre": "Chinese Journal of Geophysics",
+  "openalex_id": "S2764368349",
+  "issn_l": "0001-5733",
+  "issns": [
+   "0001-5733",
+   "0898-9591",
+   "2326-0440"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "Chinese Geophysical Society",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 6342,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2020); cobertura incompleta"
+ },
+ {
+  "nombre": "Computational Geosciences",
+  "openalex_id": "S28462638",
+  "issn_l": "1420-0597",
+  "issns": [
+   "1420-0597",
+   "1573-1499"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1631,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Modelado computacional del subsuelo"
+ },
+ {
+  "nombre": "Computers & Geosciences",
+  "openalex_id": "S61699894",
+  "issn_l": "0098-3004",
+  "issns": [
+   "0098-3004",
+   "1873-7803"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "IAMG",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 6868,
+  "enfoque": "principal",
+  "en_listas": [
+   "Sociedad"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Computing Techniques for Geophysical and Geochemical Exploration",
+  "openalex_id": "S2764469536",
+  "issn_l": "1001-1749",
+  "issns": [
+   "1001-1749"
+  ],
+  "editorial": "Chengdu University of Technology",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1113,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "物探化探计算技术; OpenAlex sin trabajos 2025-2026"
+ },
+ {
+  "nombre": "Contributions to Geophysics and Geodesy",
+  "openalex_id": "S4210222768",
+  "issn_l": "1335-2806",
+  "issns": [
+   "1335-2806",
+   "1338-0540"
+  ],
+  "editorial": "Slovak Academy of Sciences",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 484,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Contributions to Mineralogy and Petrology",
+  "openalex_id": "S29251328",
+  "issn_l": "0010-7999",
+  "issns": [
+   "0010-7999",
+   "1432-0967"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 7391,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "CT&F - Ciencia, Tecnología y Futuro",
+  "openalex_id": "S2480811292",
+  "issn_l": "0122-5383",
+  "issns": [
+   "0122-5383",
+   "2382-4581"
+  ],
+  "editorial": "Ecopetrol S.A.",
+  "sociedad": "Ecopetrol",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 467,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Doklady Earth Sciences",
+  "openalex_id": "S182375677",
+  "issn_l": "1028-334X",
+  "issns": [
+   "1028-334X",
+   "1531-8354"
+  ],
+  "editorial": "Pleiades Publishing",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 6542,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Academia Rusa de Ciencias"
+ },
+ {
+  "nombre": "Dynamic Processes in Geospheres",
+  "openalex_id": "S4210225363",
+  "issn_l": "2222-8535",
+  "issns": [
+   "2222-8535",
+   "2949-0995"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 221,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earth and Planetary Science Letters",
+  "openalex_id": "S119230507",
+  "issn_l": "0012-821X",
+  "issns": [
+   "0012-821X",
+   "1385-013X"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 21937,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earth and Space Science",
+  "openalex_id": "S2764679394",
+  "issn_l": "2333-5084",
+  "issns": [
+   "2333-5084"
+  ],
+  "editorial": "American Geophysical Union",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2608,
+  "enfoque": "principal",
+  "en_listas": [
+   "Sociedad"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earth Planets and Space",
+  "openalex_id": "S130797008",
+  "issn_l": "1343-8832",
+  "issns": [
+   "1343-8832",
+   "1880-5981"
+  ],
+  "editorial": "Springer Nature",
+  "sociedad": "SGEPSS / SSJ / VSJ / GSJ / JSPS",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 4968,
+  "enfoque": "principal",
+  "en_listas": [
+   "Sociedad",
+   "Scholar Metrics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earth Sciences Research Journal",
+  "openalex_id": "S123144898",
+  "issn_l": "1794-6190",
+  "issns": [
+   "1794-6190",
+   "2339-3459"
+  ],
+  "editorial": "National University of Colombia",
+  "sociedad": "",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 750,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Universidad Nacional de Colombia"
+ },
+ {
+  "nombre": "Earth Surface Dynamics",
+  "openalex_id": "S4210169354",
+  "issn_l": "2196-6311",
+  "issns": [
+   "2196-6311",
+   "2196-632X"
+  ],
+  "editorial": "Copernicus Publications",
+  "sociedad": "EGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 744,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earthquake",
+  "openalex_id": "",
+  "issn_l": "1000-3274",
+  "issns": [
+   "1000-3274"
+  ],
+  "editorial": "Science Press",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 0,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "地震 (Dizhen, China); no encontrada en OpenAlex con certeza"
+ },
+ {
+  "nombre": "Earthquake Engineering and Engineering Dynamics",
+  "openalex_id": "S2765061882",
+  "issn_l": "1000-1301",
+  "issns": [
+   "1000-1301"
+  ],
+  "editorial": "Editorial office of Earthquake Engineering and Engineering Dynamics",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1135,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2017); cobertura incompleta"
+ },
+ {
+  "nombre": "Earthquake Engineering and Engineering Vibration",
+  "openalex_id": "S161663405",
+  "issn_l": "1671-3664",
+  "issns": [
+   "1671-3664",
+   "1993-503X"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1922,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earthquake Engineering and Resilience",
+  "openalex_id": "S4220651521",
+  "issn_l": "2770-5706",
+  "issns": [
+   "2770-5706",
+   "2770-5714"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 181,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earthquake Research Advances",
+  "openalex_id": "S4393918158",
+  "issn_l": "2096-9996",
+  "issns": [
+   "2096-9996",
+   "2772-4670"
+  ],
+  "editorial": "KeAi Communications Co.",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 229,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earthquake Science",
+  "openalex_id": "S4306546413",
+  "issn_l": "1674-4519",
+  "issns": [
+   "1674-4519",
+   "1867-8777"
+  ],
+  "editorial": "KeAi Communications Co.",
+  "sociedad": "Seismological Society of China",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2133,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earthquake Spectra",
+  "openalex_id": "S117562080",
+  "issn_l": "1944-8201",
+  "issns": [
+   "1944-8201",
+   "8755-2930"
+  ],
+  "editorial": "SAGE Publishing",
+  "sociedad": "EERI",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3533,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Earthquakes in Northern Eurasia",
+  "openalex_id": "S4210235196",
+  "issn_l": "1818-6254",
+  "issns": [
+   "1818-6254"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 249,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Economic Geology",
+  "openalex_id": "S4210182989",
+  "issn_l": "0361-0128",
+  "issns": [
+   "0361-0128",
+   "1554-0774"
+  ],
+  "editorial": "Society of Economic Geologists, Inc",
+  "sociedad": "Society of Economic Geologists",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 11133,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Energy Exploration & Exploitation",
+  "openalex_id": "S73050191",
+  "issn_l": "0144-5987",
+  "issns": [
+   "0144-5987",
+   "2048-4054"
+  ],
+  "editorial": "SAGE Publishing",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2843,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Energy Geoscience",
+  "openalex_id": "S4210235428",
+  "issn_l": "2666-7592",
+  "issns": [
+   "2666-7592"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 501,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Exploration Geophysics",
+  "openalex_id": "S19171858",
+  "issn_l": "0812-3985",
+  "issns": [
+   "0812-3985",
+   "1834-7533"
+  ],
+  "editorial": "Taylor & Francis",
+  "sociedad": "ASEG",
+  "region": "Oceanía",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3036,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "First Break",
+  "openalex_id": "S126211104",
+  "issn_l": "0263-5046",
+  "issns": [
+   "0263-5046",
+   "1365-2397"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "EAGE",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3236,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Fizika Zemli (Физика Земли)",
+  "openalex_id": "S4210207145",
+  "issn_l": "0002-3337",
+  "issns": [
+   "0002-3337",
+   "3034-6452"
+  ],
+  "editorial": "Russian Academy of Sciences",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1111,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Edición rusa de Izvestiya Physics of the Solid Earth"
+ },
+ {
+  "nombre": "Fundamental and Applied Hydrophysics",
+  "openalex_id": "S4210180723",
+  "issn_l": "2073-6673",
+  "issns": [
+   "2073-6673",
+   "2782-5221"
+  ],
+  "editorial": "Russian Academy of Sciences",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 388,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Gas Science and Engineering",
+  "openalex_id": "S4387285525",
+  "issn_l": "2949-9089",
+  "issns": [
+   "2949-9089"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 877,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": "Sucesora de Journal of Natural Gas Science and Engineering"
+ },
+ {
+  "nombre": "Geochemical Journal",
+  "openalex_id": "S146360593",
+  "issn_l": "0016-7002",
+  "issns": [
+   "0016-7002",
+   "1880-5973"
+  ],
+  "editorial": "The Geochemical Society of Japan",
+  "sociedad": "Geochemical Society of Japan",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2201,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geochemistry",
+  "openalex_id": "S2898436872",
+  "issn_l": "0009-2819",
+  "issns": [
+   "0009-2819",
+   "1611-5864"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1475,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geochemistry International",
+  "openalex_id": "S57275407",
+  "issn_l": "0016-7029",
+  "issns": [
+   "0016-7029",
+   "1556-1968"
+  ],
+  "editorial": "Pleiades Publishing",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2238,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geochemistry, Geophysics, Geosystems",
+  "openalex_id": "S14326618",
+  "issn_l": "1525-2027",
+  "issns": [
+   "1525-2027"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 6761,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geodesy and Geodynamics",
+  "openalex_id": "S2764507095",
+  "issn_l": "1674-9847",
+  "issns": [
+   "1674-9847",
+   "2589-0573"
+  ],
+  "editorial": "KeAi",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1009,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geodeziya i Kartografiya",
+  "openalex_id": "S4210204637",
+  "issn_l": "0016-7126",
+  "issns": [
+   "0016-7126",
+   "2587-8492"
+  ],
+  "editorial": "Center of Geodesy, Cartography and SDI, FSBI",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1388,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geodynamics",
+  "openalex_id": "S4210180042",
+  "issn_l": "1992-142X",
+  "issns": [
+   "1992-142X",
+   "2519-2663"
+  ],
+  "editorial": "Lviv Polytechnic National University",
+  "sociedad": "Ukrainian Geodesy and Cartography",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 657,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geodynamics and Tectonophysics",
+  "openalex_id": "S2736522735",
+  "issn_l": "2078-502X",
+  "issns": [
+   "2078-502X"
+  ],
+  "editorial": "Institute of the Earth's crust, Siberian Branch of RAS",
+  "sociedad": "Institute of the Earth's Crust SB RAS",
+  "region": "Rusia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 917,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geoenergy",
+  "openalex_id": "S4387286643",
+  "issn_l": "2755-1725",
+  "issns": [
+   "2755-1725"
+  ],
+  "editorial": "Geological Society of London",
+  "sociedad": "Geological Society of London",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 122,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Geoenergía y subsuelo"
+ },
+ {
+  "nombre": "Geoenergy Science and Engineering",
+  "openalex_id": "S4387285440",
+  "issn_l": "2949-8910",
+  "issns": [
+   "2949-8910"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3184,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics",
+   "OpenAlex"
+  ],
+  "nota": "Sucesora de Journal of Petroleum Science and Engineering"
+ },
+ {
+  "nombre": "Geofísica Internacional",
+  "openalex_id": "S4394735571",
+  "issn_l": "0016-7169",
+  "issns": [
+   "0016-7169",
+   "2954-436X"
+  ],
+  "editorial": "Universidad Nacional Autonoma de Mexico",
+  "sociedad": "Unión Geofísica Mexicana / UNAM",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2096,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geofizicheskiy Zhurnal",
+  "openalex_id": "S4210204540",
+  "issn_l": "0203-3100",
+  "issns": [
+   "0203-3100",
+   "2524-1052"
+  ],
+  "editorial": "Subbotin Institute of Geophysics of the National Academy of Sciences of Ukraine (SIG of NASU).",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1022,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geofizika (EAGO, Rusia)",
+  "openalex_id": "S4404676836",
+  "issn_l": "1681-4568",
+  "issns": [
+   "1681-4568"
+  ],
+  "editorial": "",
+  "sociedad": "EAGO",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 373,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Euro-Asian Geophysical Society"
+ },
+ {
+  "nombre": "Geofizika (Zagreb)",
+  "openalex_id": "S204963351",
+  "issn_l": "0352-3659",
+  "issns": [
+   "0352-3659",
+   "1846-6346"
+  ],
+  "editorial": "University of Zagreb",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 216,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geological Review",
+  "openalex_id": "S2764999271",
+  "issn_l": "0371-5736",
+  "issns": [
+   "0371-5736"
+  ],
+  "editorial": "Geological Society of China",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1339,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2019); cobertura incompleta"
+ },
+ {
+  "nombre": "Geological Survey of China",
+  "openalex_id": "",
+  "issn_l": "2095-8706",
+  "issns": [
+   "2095-8706"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 0,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "中国地质调查; no encontrada en OpenAlex"
+ },
+ {
+  "nombre": "Geologija",
+  "openalex_id": "S70511428",
+  "issn_l": "0016-7789",
+  "issns": [
+   "0016-7789",
+   "1854-620X"
+  ],
+  "editorial": "Geological Survey of Slovenia",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 820,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geologiya i Geofizika Yuga Rossii",
+  "openalex_id": "S4210183941",
+  "issn_l": "2221-3198",
+  "issns": [
+   "2221-3198",
+   "2686-7486"
+  ],
+  "editorial": "Geophysical Institute of the Vladikavkaz Scientific Centre of the Russian Academy of Sciences",
+  "sociedad": "Vladikavkaz Scientific Centre RAS",
+  "region": "Rusia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 729,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geologiya Nefti i Gaza",
+  "openalex_id": "S4210167835",
+  "issn_l": "0016-7894",
+  "issns": [
+   "0016-7894",
+   "2587-8263"
+  ],
+  "editorial": "All-Russian Research Geological Oil Institute (VNIGNI)",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 643,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geology and Exploration (Dizhi yu Kantan, 地质与勘探)",
+  "openalex_id": "S2764499046",
+  "issn_l": "0495-5331",
+  "issns": [
+   "0495-5331"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1008,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2008); cobertura incompleta"
+ },
+ {
+  "nombre": "Geology and Mineral Resources of Siberia",
+  "openalex_id": "S4210190430",
+  "issn_l": "2078-0575",
+  "issns": [
+   "2078-0575",
+   "2311-9594"
+  ],
+  "editorial": "Siberian Research Institute of Geology, Geophysics and Mineral Resources",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 433,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2024); cobertura incompleta"
+ },
+ {
+  "nombre": "Geology Geophysics & Environment",
+  "openalex_id": "S4210178769",
+  "issn_l": "0138-0974",
+  "issns": [
+   "0138-0974",
+   "2299-8004",
+   "2353-0782",
+   "2353-0790"
+  ],
+  "editorial": "AGH University of Science and Technology",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 590,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "AGH, Polonia"
+ },
+ {
+  "nombre": "Geoloski Anali Balkanskoga Poluostrva",
+  "openalex_id": "S4210189147",
+  "issn_l": "0350-0608",
+  "issns": [
+   "0350-0608",
+   "2406-0747"
+  ],
+  "editorial": "Faculty of Mining and Geology, Belgrade",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 423,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geomagnetism and Aeronomy",
+  "openalex_id": "S118794974",
+  "issn_l": "0016-7932",
+  "issns": [
+   "0016-7932",
+   "0016-7940",
+   "1555-645X",
+   "3034-5022"
+  ],
+  "editorial": "Pleiades Publishing",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 8629,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geomechanics and Geophysics for Geo-Energy and Geo-Resources",
+  "openalex_id": "S4210236237",
+  "issn_l": "2363-8419",
+  "issns": [
+   "2363-8419",
+   "2363-8427"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1215,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geophysica",
+  "openalex_id": "",
+  "issn_l": "0367-4231",
+  "issns": [
+   "0367-4231"
+  ],
+  "editorial": "Finish Environment Institute",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 0,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "Geophysical Society of Finland; no encontrada en OpenAlex"
+ },
+ {
+  "nombre": "Geophysical and Astrophysical Fluid Dynamics",
+  "openalex_id": "S97772544",
+  "issn_l": "0309-1929",
+  "issns": [
+   "0309-1929",
+   "1026-7506",
+   "1029-0419"
+  ],
+  "editorial": "Taylor & Francis",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2108,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geophysical and Geochemical Exploration (物探与化探)",
+  "openalex_id": "S2764603350",
+  "issn_l": "1000-8918",
+  "issns": [
+   "1000-8918"
+  ],
+  "editorial": "China Aero Geophysical Survey and Remote Sensing Center for Natural Resources",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1777,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "物探与化探; OpenAlex sin trabajos 2025-2026"
+ },
+ {
+  "nombre": "Geophysical Journal International",
+  "openalex_id": "S108821158",
+  "issn_l": "0956-540X",
+  "issns": [
+   "0956-540X",
+   "1365-246X"
+  ],
+  "editorial": "Oxford University Press",
+  "sociedad": "RAS / DGG",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 20439,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geophysical Processes and Biosphere (Геофизические процессы и биосфера)",
+  "openalex_id": "S4210211454",
+  "issn_l": "1811-0045",
+  "issns": [
+   "1811-0045",
+   "2311-9578"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 331,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geophysical Prospecting",
+  "openalex_id": "S45030768",
+  "issn_l": "0016-8025",
+  "issns": [
+   "0016-8025",
+   "1365-2478"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "EAGE",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 5761,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geophysical Prospecting for Petroleum",
+  "openalex_id": "",
+  "issn_l": "1000-1441",
+  "issns": [
+   "1000-1441"
+  ],
+  "editorial": "Science Press",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 0,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "石油物探 (Shiyou Wutan); no encontrada en OpenAlex"
+ },
+ {
+  "nombre": "Geophysical Research",
+  "openalex_id": "S4210192183",
+  "issn_l": "1818-3735",
+  "issns": [
+   "1818-3735",
+   "2311-9543"
+  ],
+  "editorial": "Schmidt Institute of Physics of the Earth Russian Academy of Sciences",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 301,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geophysical Research Letters",
+  "openalex_id": "S36624081",
+  "issn_l": "0094-8276",
+  "issns": [
+   "0094-8276",
+   "1944-8007"
+  ],
+  "editorial": "American Geophysical Union",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 53648,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geophysics",
+  "openalex_id": "S106174089",
+  "issn_l": "0016-8033",
+  "issns": [
+   "0016-8033",
+   "1942-2156"
+  ],
+  "editorial": "Society of Exploration Geophysicists",
+  "sociedad": "SEG",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 15603,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geophysics and Geophysical Exploration",
+  "openalex_id": "S4306511356",
+  "issn_l": "1229-1064",
+  "issns": [
+   "1229-1064",
+   "2384-051X"
+  ],
+  "editorial": "",
+  "sociedad": "KSEG",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 582,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Corea; OpenAlex sin trabajos 2025-2026"
+ },
+ {
+  "nombre": "Georesursy",
+  "openalex_id": "S4210187720",
+  "issn_l": "1608-5043",
+  "issns": [
+   "1608-5043",
+   "1608-5078"
+  ],
+  "editorial": "Georesursy Ltd.",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1609,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geoscience Frontiers",
+  "openalex_id": "S2764860519",
+  "issn_l": "1674-9871",
+  "issns": [
+   "1674-9871",
+   "2588-9192"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2074,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geosciences Journal",
+  "openalex_id": "S145408228",
+  "issn_l": "1226-4806",
+  "issns": [
+   "1226-4806",
+   "1598-7477"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "Geological Society of Korea",
+  "region": "Asia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1516,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geoscientific Instrumentation, Methods and Data Systems",
+  "openalex_id": "S4210221359",
+  "issn_l": "2193-0856",
+  "issns": [
+   "2193-0856",
+   "2193-0864"
+  ],
+  "editorial": "Copernicus Publications",
+  "sociedad": "EGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 447,
+  "enfoque": "principal",
+  "en_listas": [
+   "Sociedad"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geotectonics",
+  "openalex_id": "S185094279",
+  "issn_l": "0016-8521",
+  "issns": [
+   "0016-8521",
+   "1556-1976",
+   "3034-4972"
+  ],
+  "editorial": "Pleiades Publishing",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 914,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Geothermal Energy",
+  "openalex_id": "S3035639243",
+  "issn_l": "2195-9706",
+  "issns": [
+   "2195-9706"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 555,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Geotermia"
+ },
+ {
+  "nombre": "Geothermics",
+  "openalex_id": "S68581467",
+  "issn_l": "0375-6505",
+  "issns": [
+   "0375-6505",
+   "1879-3576"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 4964,
+  "enfoque": "principal",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": "Geotermia; incluye exploración geofísica"
+ },
+ {
+  "nombre": "GEUS Bulletin",
+  "openalex_id": "S199319807",
+  "issn_l": "1604-8156",
+  "issns": [
+   "1604-8156",
+   "1904-4666",
+   "2597-2154",
+   "2597-2162"
+  ],
+  "editorial": "Geoloical Survey of Denmark and Greenland",
+  "sociedad": "GEUS",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 606,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "GPS Solutions",
+  "openalex_id": "S173595373",
+  "issn_l": "1080-5370",
+  "issns": [
+   "1080-5370",
+   "1521-1886"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2534,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Geodesia GNSS"
+ },
+ {
+  "nombre": "IEEE Geoscience and Remote Sensing Letters",
+  "openalex_id": "S126920919",
+  "issn_l": "1545-598X",
+  "issns": [
+   "1545-598X",
+   "1558-0571"
+  ],
+  "editorial": "Institute of Electrical and Electronics Engineers",
+  "sociedad": "IEEE GRSS",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 12035,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad"
+  ],
+  "nota": "Percepción remota; publica procesamiento sísmico y GPR"
+ },
+ {
+  "nombre": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "openalex_id": "S117727964",
+  "issn_l": "1939-1404",
+  "issns": [
+   "1939-1404",
+   "2151-1535"
+  ],
+  "editorial": "Institute of Electrical and Electronics Engineers",
+  "sociedad": "IEEE GRSS",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 12873,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad"
+  ],
+  "nota": "Percepción remota; filtrar por tema"
+ },
+ {
+  "nombre": "IEEE Transactions on Geoscience and Remote Sensing",
+  "openalex_id": "S111326731",
+  "issn_l": "0196-2892",
+  "issns": [
+   "0196-2892",
+   "1558-0644"
+  ],
+  "editorial": "Institute of Electrical and Electronics Engineers",
+  "sociedad": "IEEE GRSS",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 27693,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad"
+  ],
+  "nota": "Percepción remota; incluye radar de penetración, InSAR y procesamiento sísmico"
+ },
+ {
+  "nombre": "International Journal of Exploration Geophysics, Remote Sensing and Environment",
+  "openalex_id": "",
+  "issn_l": "1803-1447",
+  "issns": [
+   "1803-1447",
+   "1805-2266"
+  ],
+  "editorial": "CAAG - Czech Association of Geophysicists",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 0,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "Chequia; no encontrada en OpenAlex"
+ },
+ {
+  "nombre": "International Journal of Geophysics",
+  "openalex_id": "S55722137",
+  "issn_l": "1687-885X",
+  "issns": [
+   "1687-885X",
+   "1687-8868"
+  ],
+  "editorial": "Hindawi Publishing Corporation",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 329,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Interpretation",
+  "openalex_id": "S4210239846",
+  "issn_l": "2324-8858",
+  "issns": [
+   "2324-8858",
+   "2324-8866"
+  ],
+  "editorial": "Society of Exploration Geophysicists",
+  "sociedad": "SEG",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1940,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Sociedad"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "IOSR Journal of Applied Geology and Geophysics",
+  "openalex_id": "S4210188683",
+  "issn_l": "2321-0982",
+  "issns": [
+   "2321-0982",
+   "2321-0990"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "India",
+  "acceso_abierto": false,
+  "trabajos_openalex": 289,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Geología y geofísica aplicada"
+ },
+ {
+  "nombre": "Iranian Journal of Geophysics",
+  "openalex_id": "",
+  "issn_l": "2008-0336",
+  "issns": [
+   "2008-0336"
+  ],
+  "editorial": "Iranian Geophyisical Society",
+  "sociedad": "",
+  "region": "Medio Oriente",
+  "acceso_abierto": false,
+  "trabajos_openalex": 0,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "Iranian Geophysical Society; no encontrada en OpenAlex"
+ },
+ {
+  "nombre": "Iraqi Bulletin of Geology and Mining",
+  "openalex_id": "S4387290374",
+  "issn_l": "1811-4539",
+  "issns": [
+   "1811-4539",
+   "3005-3714"
+  ],
+  "editorial": "Iraq Geological Survey",
+  "sociedad": "Iraq Geological Survey",
+  "region": "Medio Oriente",
+  "acceso_abierto": true,
+  "trabajos_openalex": 268,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "ISET Journal of Earthquake Technology",
+  "openalex_id": "S5406941975",
+  "issn_l": "0972-0405",
+  "issns": [
+   "0972-0405"
+  ],
+  "editorial": "",
+  "sociedad": "ISET",
+  "region": "India",
+  "acceso_abierto": false,
+  "trabajos_openalex": 594,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Sismología de ingeniería"
+ },
+ {
+  "nombre": "Island Arc",
+  "openalex_id": "S50265103",
+  "issn_l": "1038-4871",
+  "issns": [
+   "1038-4871",
+   "1440-1738"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1568,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Japón"
+ },
+ {
+  "nombre": "Izvestiya Physics of the Solid Earth",
+  "openalex_id": "S101212950",
+  "issn_l": "1069-3513",
+  "issns": [
+   "1069-3513",
+   "1555-6506"
+  ],
+  "editorial": "Pleiades Publishing",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1853,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "JGE (Jurnal Geofisika Eksplorasi)",
+  "openalex_id": "S4210178545",
+  "issn_l": "2356-1599",
+  "issns": [
+   "2356-1599",
+   "2685-6182"
+  ],
+  "editorial": "Lampung University",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 242,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Indonesia (Universitas Lampung)"
+ },
+ {
+  "nombre": "Journal of African Earth Sciences",
+  "openalex_id": "S125636905",
+  "issn_l": "0899-5362",
+  "issns": [
+   "0899-5362",
+   "1464-343X",
+   "1879-1956"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "África",
+  "acceso_abierto": false,
+  "trabajos_openalex": 6838,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Applied Geodesy",
+  "openalex_id": "S1710380",
+  "issn_l": "1862-9016",
+  "issns": [
+   "1862-9016",
+   "1862-9024"
+  ],
+  "editorial": "De Gruyter",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 731,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Geodesia aplicada"
+ },
+ {
+  "nombre": "Journal of Applied Geophysics",
+  "openalex_id": "S100607112",
+  "issn_l": "0926-9851",
+  "issns": [
+   "0926-9851",
+   "1879-1859"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 5451,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Applied Volcanology",
+  "openalex_id": "S4210169818",
+  "issn_l": "2191-5040",
+  "issns": [
+   "2191-5040"
+  ],
+  "editorial": "BioMed Central",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 183,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Asian Earth Sciences",
+  "openalex_id": "S80045625",
+  "issn_l": "1367-9120",
+  "issns": [
+   "1367-9120",
+   "1878-5786"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 7344,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Atmospheric and Solar-Terrestrial Physics",
+  "openalex_id": "S207559368",
+  "issn_l": "1364-6826",
+  "issns": [
+   "1364-6826",
+   "1879-1824"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 6033,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Earth System Science",
+  "openalex_id": "S157804282",
+  "issn_l": "0253-4126",
+  "issns": [
+   "0253-4126",
+   "0973-774X",
+   "2347-4327"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "Indian Academy of Sciences",
+  "region": "India",
+  "acceso_abierto": false,
+  "trabajos_openalex": 4205,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Earthquake and Tsunami",
+  "openalex_id": "S117663032",
+  "issn_l": "1793-4311",
+  "issns": [
+   "1793-4311",
+   "1793-7116"
+  ],
+  "editorial": "World Scientific",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 632,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Egyptian Geophysical Society",
+  "openalex_id": "S4404675113",
+  "issn_l": "1687-2207",
+  "issns": [
+   "1687-2207"
+  ],
+  "editorial": "",
+  "sociedad": "Egyptian Geophysical Society",
+  "region": "África",
+  "acceso_abierto": false,
+  "trabajos_openalex": 302,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Environmental and Engineering Geophysics",
+  "openalex_id": "S128202773",
+  "issn_l": "1083-1363",
+  "issns": [
+   "1083-1363",
+   "1943-2658"
+  ],
+  "editorial": "Society of Exploration Geophysicists",
+  "sociedad": "EEGS",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 882,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geodesy",
+  "openalex_id": "S4210204015",
+  "issn_l": "0949-7714",
+  "issns": [
+   "0949-7714",
+   "1432-1394"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "IAG",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 4212,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geodetic Science",
+  "openalex_id": "S2738801130",
+  "issn_l": "2081-9919",
+  "issns": [
+   "2081-9919",
+   "2081-9943"
+  ],
+  "editorial": "De Gruyter Open",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 305,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geodynamics",
+  "openalex_id": "S140409716",
+  "issn_l": "0264-3707",
+  "issns": [
+   "0264-3707",
+   "1879-1670"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2499,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geography (Chigaku Zasshi)",
+  "openalex_id": "S2914338665",
+  "issn_l": "0022-135X",
+  "issns": [
+   "0022-135X",
+   "1884-0884"
+  ],
+  "editorial": "Taylor & Francis",
+  "sociedad": "Tokyo Geographical Society",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 19256,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geomechanics",
+  "openalex_id": "S2764975289",
+  "issn_l": "1006-6616",
+  "issns": [
+   "1006-6616"
+  ],
+  "editorial": "Chinese Academy of Geological Sciences Institute of Geomechanics",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 638,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2018); cobertura incompleta"
+ },
+ {
+  "nombre": "Journal of Geophysical Prospecting",
+  "openalex_id": "S7407055850",
+  "issn_l": "3117-6518",
+  "issns": [
+   "3117-6518"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 40,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Revista nueva (Elsevier)"
+ },
+ {
+  "nombre": "Journal of Geophysical Research Machine Learning and Computation",
+  "openalex_id": "S4393248858",
+  "issn_l": "2993-5210",
+  "issns": [
+   "2993-5210"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 483,
+  "enfoque": "principal",
+  "en_listas": [
+   "Sociedad",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geophysical Research: Atmospheres",
+  "openalex_id": "S207178839",
+  "issn_l": "0148-0227",
+  "issns": [
+   "0148-0227",
+   "2156-2202",
+   "2169-897X",
+   "2169-8996"
+  ],
+  "editorial": "American Geophysical Union",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 99273,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geophysical Research: Earth Surface",
+  "openalex_id": "S4210168721",
+  "issn_l": "2169-9003",
+  "issns": [
+   "2169-9003",
+   "2169-9011"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2533,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geophysical Research: Oceans",
+  "openalex_id": "S4210200322",
+  "issn_l": "2169-9275",
+  "issns": [
+   "2169-9275",
+   "2169-9291"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 7227,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geophysical Research: Planets",
+  "openalex_id": "S4210222121",
+  "issn_l": "2169-9097",
+  "issns": [
+   "2169-9097",
+   "2169-9100"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3423,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geophysical Research: Solid Earth",
+  "openalex_id": "S4210228715",
+  "issn_l": "2169-9313",
+  "issns": [
+   "2169-9313",
+   "2169-9356"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 8234,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geophysical Research: Space Physics",
+  "openalex_id": "S4210195943",
+  "issn_l": "2169-9380",
+  "issns": [
+   "2169-9380",
+   "2169-9402"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 10261,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Geophysics and Engineering",
+  "openalex_id": "S35316464",
+  "issn_l": "1742-2132",
+  "issns": [
+   "1742-2132",
+   "1742-2140"
+  ],
+  "editorial": "IOP Publishing",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2115,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Glaciology",
+  "openalex_id": "S140216511",
+  "issn_l": "0022-1430",
+  "issns": [
+   "0022-1430",
+   "1727-5652"
+  ],
+  "editorial": "Cambridge University Press",
+  "sociedad": "International Glaciological Society",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 6880,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": "Glaciología; incluye geofísica del hielo"
+ },
+ {
+  "nombre": "Journal of Glaciology and Geocryology",
+  "openalex_id": "S2764389030",
+  "issn_l": "1000-0240",
+  "issns": [
+   "1000-0240"
+  ],
+  "editorial": "Science Press",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1699,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2017); cobertura incompleta"
+ },
+ {
+  "nombre": "Journal of Mineralogical and Petrological Sciences",
+  "openalex_id": "S18095265",
+  "issn_l": "1345-6296",
+  "issns": [
+   "1345-6296",
+   "1349-3825"
+  ],
+  "editorial": "Japan Association of Mineralogical Sciences",
+  "sociedad": "Japan Association of Mineralogical Sciences",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1000,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Mining and Environment",
+  "openalex_id": "S2764358612",
+  "issn_l": "2251-8592",
+  "issns": [
+   "2251-8592",
+   "2251-8606"
+  ],
+  "editorial": "Shahrood University of Technology",
+  "sociedad": "",
+  "region": "Medio Oriente",
+  "acceso_abierto": false,
+  "trabajos_openalex": 411,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2021); cobertura incompleta"
+ },
+ {
+  "nombre": "Journal of Natural Gas Geoscience",
+  "openalex_id": "S4210220297",
+  "issn_l": "2468-256X",
+  "issns": [
+   "2468-256X",
+   "2543-151X"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 394,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Petroleum Exploration and Production Technology",
+  "openalex_id": "S2764546325",
+  "issn_l": "2190-0558",
+  "issns": [
+   "2190-0558",
+   "2190-0566"
+  ],
+  "editorial": "Springer Nature",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2184,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Petroleum Geology",
+  "openalex_id": "S198628674",
+  "issn_l": "0141-6421",
+  "issns": [
+   "0141-6421",
+   "1747-5457"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2504,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Geología del petróleo"
+ },
+ {
+  "nombre": "Journal of Petrology",
+  "openalex_id": "S110213010",
+  "issn_l": "0022-3530",
+  "issns": [
+   "0022-3530",
+   "1460-2415"
+  ],
+  "editorial": "Oxford University Press",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 4240,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Physical Oceanography",
+  "openalex_id": "S162372621",
+  "issn_l": "0022-3670",
+  "issns": [
+   "0022-3670",
+   "1520-0485"
+  ],
+  "editorial": "American Meteorological Society",
+  "sociedad": "AMS",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 8977,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": "Oceanografía física"
+ },
+ {
+  "nombre": "Journal of Seismic Exploration",
+  "openalex_id": "S131394487",
+  "issn_l": "0963-0651",
+  "issns": [
+   "0963-0651"
+  ],
+  "editorial": "Society of Exploration Geophysicists",
+  "sociedad": "SEG",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 170,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Seismology",
+  "openalex_id": "S198209080",
+  "issn_l": "1383-4649",
+  "issns": [
+   "1383-4649",
+   "1573-157X"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2051,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Seismology and Earthquake Engineering",
+  "openalex_id": "S2764399641",
+  "issn_l": "1735-1669",
+  "issns": [
+   "1735-1669"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Medio Oriente",
+  "acceso_abierto": false,
+  "trabajos_openalex": 291,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Irán (IIEES); OpenAlex sin trabajos 2025-2026"
+ },
+ {
+  "nombre": "Journal of South American Earth Sciences",
+  "openalex_id": "S27476350",
+  "issn_l": "0895-9811",
+  "issns": [
+   "0895-9811",
+   "1873-0647"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Latinoamérica",
+  "acceso_abierto": false,
+  "trabajos_openalex": 6030,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Space Weather and Space Climate",
+  "openalex_id": "S2502983579",
+  "issn_l": "2115-7251",
+  "issns": [
+   "2115-7251"
+  ],
+  "editorial": "EDP Open",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 659,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Clima espacial"
+ },
+ {
+  "nombre": "Journal of the Earth and Space Physics (فیزیک زمین و فضا)",
+  "openalex_id": "S4306537026",
+  "issn_l": "2538-371X",
+  "issns": [
+   "2538-371X",
+   "2538-3906"
+  ],
+  "editorial": "Institute of Geophysics",
+  "sociedad": "",
+  "region": "Medio Oriente",
+  "acceso_abierto": false,
+  "trabajos_openalex": 766,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "Coincidencia por nombre en OpenAlex (registro sin ISSN); OpenAlex sin trabajos 2025-2026 (último año con datos: 2021); cobertura incompleta"
+ },
+ {
+  "nombre": "Journal of the Geological Society of India",
+  "openalex_id": "S60020396",
+  "issn_l": "0016-7622",
+  "issns": [
+   "0016-7622",
+   "0974-6889"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "Geological Society of India",
+  "region": "India",
+  "acceso_abierto": false,
+  "trabajos_openalex": 8735,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of the Geological Survey of Brazil",
+  "openalex_id": "S4210195697",
+  "issn_l": "2595-1939",
+  "issns": [
+   "2595-1939"
+  ],
+  "editorial": "Geological Survey of Brazil",
+  "sociedad": "Serviço Geológico do Brasil",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 179,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of the Geothermal Research Society of Japan",
+  "openalex_id": "S4306516158",
+  "issn_l": "0388-6735",
+  "issns": [
+   "0388-6735",
+   "1883-5775"
+  ],
+  "editorial": "Geothermal Research Society of Japan",
+  "sociedad": "Geothermal Research Society of Japan",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 427,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2019); cobertura incompleta"
+ },
+ {
+  "nombre": "Journal of the Indian Geophysical Union",
+  "openalex_id": "S5406932759",
+  "issn_l": "0257-7968",
+  "issns": [
+   "0257-7968",
+   "0971-9709"
+  ],
+  "editorial": "",
+  "sociedad": "Indian Geophysical Union",
+  "region": "India",
+  "acceso_abierto": false,
+  "trabajos_openalex": 58,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Volcanology and Geothermal Research",
+  "openalex_id": "S187199247",
+  "issn_l": "0377-0273",
+  "issns": [
+   "0377-0273",
+   "1872-6097"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 8154,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Journal of Volcanology and Seismology",
+  "openalex_id": "S135884778",
+  "issn_l": "0742-0463",
+  "issns": [
+   "0742-0463",
+   "1819-7108",
+   "3034-5138"
+  ],
+  "editorial": "Pleiades Publishing",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 767,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Jurnal Geofisika",
+  "openalex_id": "S4210208698",
+  "issn_l": "2477-6084",
+  "issns": [
+   "2477-6084"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 114,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Indonesia"
+ },
+ {
+  "nombre": "Jurnal Meteorologi dan Geofisika",
+  "openalex_id": "S4210188169",
+  "issn_l": "1411-3082",
+  "issns": [
+   "1411-3082",
+   "2527-5372"
+  ],
+  "editorial": "Meteorological, Climatological, And Geophysical Agency",
+  "sociedad": "BMKG",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 357,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Indonesia"
+ },
+ {
+  "nombre": "Jurnal Rekayasa Geofisika Indonesia",
+  "openalex_id": "S4387282610",
+  "issn_l": "2685-8649",
+  "issns": [
+   "2685-8649",
+   "2685-8657"
+  ],
+  "editorial": "Universitas Halu Oleo",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 108,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Indonesia"
+ },
+ {
+  "nombre": "Jurnal Stasiun Geofisika Sleman",
+  "openalex_id": "S7407079138",
+  "issn_l": "3026-3875",
+  "issns": [
+   "3026-3875"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 31,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Indonesia (BMKG Sleman)"
+ },
+ {
+  "nombre": "Leading Edge",
+  "openalex_id": "S4210172657",
+  "issn_l": "1070-485X",
+  "issns": [
+   "1070-485X",
+   "1938-3789"
+  ],
+  "editorial": "Society of Exploration Geophysicists",
+  "sociedad": "SEG",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 10198,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Lithologic Reservoirs",
+  "openalex_id": "S2764996244",
+  "issn_l": "1673-8926",
+  "issns": [
+   "1673-8926"
+  ],
+  "editorial": "Science Press",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 813,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "Coincidencia por nombre en OpenAlex (registro sin ISSN); OpenAlex sin trabajos 2025-2026 (último año con datos: 2015); cobertura incompleta"
+ },
+ {
+  "nombre": "Lithosphere (Russian Federation)",
+  "openalex_id": "S4306539482",
+  "issn_l": "1681-9004",
+  "issns": [
+   "1681-9004",
+   "2500-302X"
+  ],
+  "editorial": "AN Zavaritsky Institute of Geology and Geochemistry",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1354,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Magyar Geofizika",
+  "openalex_id": "",
+  "issn_l": "0025-0120",
+  "issns": [
+   "0025-0120"
+  ],
+  "editorial": "Association of Hungarian Geophysicists",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 0,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "Asociación Húngara de Geofísicos; no encontrada en OpenAlex"
+ },
+ {
+  "nombre": "Marine and Petroleum Geology",
+  "openalex_id": "S93565542",
+  "issn_l": "0264-8172",
+  "issns": [
+   "0264-8172",
+   "1873-4073"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 7869,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Marine Geodesy",
+  "openalex_id": "S26175489",
+  "issn_l": "0149-0419",
+  "issns": [
+   "0149-0419",
+   "1521-060X"
+  ],
+  "editorial": "Taylor & Francis",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1548,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Geodesia marina"
+ },
+ {
+  "nombre": "Marine Geology and Quaternary Geology",
+  "openalex_id": "S29166240",
+  "issn_l": "0256-1492",
+  "issns": [
+   "0256-1492"
+  ],
+  "editorial": "Science Press",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1345,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2015); cobertura incompleta"
+ },
+ {
+  "nombre": "Marine Geophysical Research",
+  "openalex_id": "S82978933",
+  "issn_l": "0025-3235",
+  "issns": [
+   "0025-3235",
+   "1573-0581"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1338,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Marine Origin Petroleum Geology",
+  "openalex_id": "",
+  "issn_l": "1672-9854",
+  "issns": [
+   "1672-9854"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 0,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "海相油气地质; no encontrada en OpenAlex"
+ },
+ {
+  "nombre": "Mathematical Geosciences",
+  "openalex_id": "S4210237802",
+  "issn_l": "1874-8953",
+  "issns": [
+   "1874-8953",
+   "1874-8961"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "IAMG",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1232,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad"
+  ],
+  "nota": "Geoestadística e inversión"
+ },
+ {
+  "nombre": "Mausam",
+  "openalex_id": "S977864947",
+  "issn_l": "0252-9416",
+  "issns": [
+   "0252-9416"
+  ],
+  "editorial": "India Meteorological Department",
+  "sociedad": "India Meteorological Department",
+  "region": "India",
+  "acceso_abierto": true,
+  "trabajos_openalex": 6064,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Meteoritics and Planetary Science",
+  "openalex_id": "S147556662",
+  "issn_l": "1086-9379",
+  "issns": [
+   "1086-9379",
+   "1945-5100"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "Meteoritical Society",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 7954,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Mineralium Deposita",
+  "openalex_id": "S30657385",
+  "issn_l": "0026-4598",
+  "issns": [
+   "0026-4598",
+   "1432-1866"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "SGA",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 4360,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Mineralogy and Petrology",
+  "openalex_id": "S22631650",
+  "issn_l": "0930-0708",
+  "issns": [
+   "0930-0708",
+   "1438-1168"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3007,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Mongolian Geoscientist",
+  "openalex_id": "S4210201124",
+  "issn_l": "2220-0622",
+  "issns": [
+   "2220-0622",
+   "2663-5151"
+  ],
+  "editorial": "Mongolian Academy of Sciences",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 87,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Mongolian Journal of Astronomy and Geophysics",
+  "openalex_id": "S5407022915",
+  "issn_l": "2709-1538",
+  "issns": [
+   "2709-1538",
+   "2709-1546"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 27,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Mongolia"
+ },
+ {
+  "nombre": "Nafta - Gaz",
+  "openalex_id": "S4210202033",
+  "issn_l": "0867-8871",
+  "issns": [
+   "0867-8871"
+  ],
+  "editorial": "Oil and Gas Institute – National Research Institute",
+  "sociedad": "Oil and Gas Institute (INiG)",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1148,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Natural Gas Geoscience (Tianranqi Diqiu Kexue, 天然气地球科学)",
+  "openalex_id": "S2764802241",
+  "issn_l": "1672-1926",
+  "issns": [
+   "1672-1926"
+  ],
+  "editorial": "Science Press",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1662,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": "Natural Gas Geoscience (天然气地球科学); OpenAlex sin trabajos 2025-2026"
+ },
+ {
+  "nombre": "Natural Gas Industry B",
+  "openalex_id": "S2738169147",
+  "issn_l": "2352-8540",
+  "issns": [
+   "2352-8540",
+   "2352-8559"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 855,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Natural Hazards and Earth System Sciences",
+  "openalex_id": "S70708404",
+  "issn_l": "1561-8633",
+  "issns": [
+   "1561-8633",
+   "1684-9981"
+  ],
+  "editorial": "Copernicus Publications",
+  "sociedad": "EGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 4695,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad"
+  ],
+  "nota": "Riesgos naturales; incluye sismos, tsunamis y volcanes"
+ },
+ {
+  "nombre": "Natural Resources Research",
+  "openalex_id": "S2764600758",
+  "issn_l": "1520-7439",
+  "issns": [
+   "1520-7439",
+   "1573-8981"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "IAMG",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2192,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad"
+  ],
+  "nota": "Exploración de recursos"
+ },
+ {
+  "nombre": "Nature Geoscience",
+  "openalex_id": "S48977010",
+  "issn_l": "1752-0894",
+  "issns": [
+   "1752-0894",
+   "1752-0908"
+  ],
+  "editorial": "Nature Portfolio",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 5051,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": "Revista Nature de geociencias (Scholar Geophysics); filtrar por tema"
+ },
+ {
+  "nombre": "Near Surface Geophysics",
+  "openalex_id": "S39675887",
+  "issn_l": "1569-4445",
+  "issns": [
+   "1569-4445",
+   "1873-0604"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "EAGE",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1340,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "New Zealand Journal of Geology and Geophysics",
+  "openalex_id": "S14626285",
+  "issn_l": "0028-8306",
+  "issns": [
+   "0028-8306",
+   "1175-8791"
+  ],
+  "editorial": "Taylor & Francis",
+  "sociedad": "Geological Society of New Zealand",
+  "region": "Oceanía",
+  "acceso_abierto": false,
+  "trabajos_openalex": 4063,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Nonlinear Processes in Geophysics",
+  "openalex_id": "S190716948",
+  "issn_l": "1023-5809",
+  "issns": [
+   "1023-5809",
+   "1607-7946"
+  ],
+  "editorial": "Copernicus Publications",
+  "sociedad": "EGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1630,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Norwegian Journal of Geology",
+  "openalex_id": "S4210175885",
+  "issn_l": "2387-5844",
+  "issns": [
+   "2387-5844",
+   "2387-5852"
+  ],
+  "editorial": "Norwegian Geological Society",
+  "sociedad": "Geological Society of Norway",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 247,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "NRIAG Journal of Astronomy and Geophysics",
+  "openalex_id": "S2764923129",
+  "issn_l": "2090-9977",
+  "issns": [
+   "2090-9977",
+   "2090-9985"
+  ],
+  "editorial": "Taylor & Francis",
+  "sociedad": "NRIAG",
+  "region": "África",
+  "acceso_abierto": true,
+  "trabajos_openalex": 426,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Egipto"
+ },
+ {
+  "nombre": "Oil Geophysical Prospecting (Shiyou Diqiu Wuli Kantan, 石油地球物理勘探)",
+  "openalex_id": "S2764400239",
+  "issn_l": "1000-7210",
+  "issns": [
+   "1000-7210"
+  ],
+  "editorial": "Science Press",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 569,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Oil Geophysical Prospecting (石油地球物理勘探); OpenAlex sin trabajos 2025-2026"
+ },
+ {
+  "nombre": "Open Journal of Earthquake Research",
+  "openalex_id": "S4210202076",
+  "issn_l": "2169-9623",
+  "issns": [
+   "2169-9623",
+   "2169-9631"
+  ],
+  "editorial": "Scientific Research Publishing",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 180,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Papers in Meteorology and Geophysics",
+  "openalex_id": "S99792956",
+  "issn_l": "0031-126X",
+  "issns": [
+   "0031-126X",
+   "1880-6643"
+  ],
+  "editorial": "Meteorological Research Institute",
+  "sociedad": "JMA",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1222,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2023); cobertura incompleta"
+ },
+ {
+  "nombre": "Periodico di Mineralogia",
+  "openalex_id": "S94480249",
+  "issn_l": "0369-8963",
+  "issns": [
+   "0369-8963",
+   "2239-1002"
+  ],
+  "editorial": "Sapienza Universita Editrice",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 119,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Petroleum Exploration and Development",
+  "openalex_id": "S142630227",
+  "issn_l": "1876-3804",
+  "issns": [
+   "1876-3804",
+   "2096-4803"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 3325,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": "PetroChina RIPED"
+ },
+ {
+  "nombre": "Petroleum Geology and Experiment",
+  "openalex_id": "S2764510484",
+  "issn_l": "2363-7625",
+  "issns": [
+   "1001-6112",
+   "2363-7625"
+  ],
+  "editorial": "Springer Nature",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 289,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2019); cobertura incompleta"
+ },
+ {
+  "nombre": "Petroleum Geology and Oilfield Development in Daqing",
+  "openalex_id": "S2764357144",
+  "issn_l": "1000-3754",
+  "issns": [
+   "1000-3754"
+  ],
+  "editorial": "Daqing Oilfield Company",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1066,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "Coincidencia por nombre en OpenAlex (registro sin ISSN); OpenAlex sin trabajos 2025-2026 (último año con datos: 2019); cobertura incompleta"
+ },
+ {
+  "nombre": "Petroleum Geoscience",
+  "openalex_id": "S139447867",
+  "issn_l": "1354-0793",
+  "issns": [
+   "1354-0793",
+   "2041-496X"
+  ],
+  "editorial": "Zoological Society of London",
+  "sociedad": "EAGE / Geological Society of London",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1156,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Petroleum Research",
+  "openalex_id": "S2898411357",
+  "issn_l": "2096-2495",
+  "issns": [
+   "2096-2495",
+   "2524-1729"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 547,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Petroleum Science",
+  "openalex_id": "S177501576",
+  "issn_l": "1995-8226",
+  "issns": [
+   "1672-5107",
+   "1995-8226"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "China University of Petroleum (Beijing)",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 3041,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Petrophysics (SPWLA Journal of Formation Evaluation and Reservoir Description)",
+  "openalex_id": "S8807448",
+  "issn_l": "1529-9074",
+  "issns": [
+   "1529-9074",
+   "2641-4112"
+  ],
+  "editorial": "",
+  "sociedad": "SPWLA",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 916,
+  "enfoque": "principal",
+  "en_listas": [
+   "Sociedad",
+   "OpenAlex"
+  ],
+  "nota": "Petrofísica y registros de pozo"
+ },
+ {
+  "nombre": "Physical Oceanography",
+  "openalex_id": "S173130852",
+  "issn_l": "0928-5105",
+  "issns": [
+   "0928-5105",
+   "1573-160X"
+  ],
+  "editorial": "Federal State Budget Scientific Institution «Marine Hydrophysical Institute of RAS»",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1286,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2022); cobertura incompleta"
+ },
+ {
+  "nombre": "Physics and Chemistry of the Earth",
+  "openalex_id": "S4210168340",
+  "issn_l": "1474-7065",
+  "issns": [
+   "1474-7065",
+   "1873-5193"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 4152,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Physics of the Earth and Planetary Interiors",
+  "openalex_id": "S106840945",
+  "issn_l": "0031-9201",
+  "issns": [
+   "0031-9201",
+   "1872-7395"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 7716,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Planetary Science Journal",
+  "openalex_id": "S4210170572",
+  "issn_l": "2632-3338",
+  "issns": [
+   "2632-3338"
+  ],
+  "editorial": "Institute of Physics",
+  "sociedad": "AAS",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1679,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Preview (ASEG)",
+  "openalex_id": "S4210187471",
+  "issn_l": "1443-2471",
+  "issns": [
+   "1443-2471",
+   "1836-084X"
+  ],
+  "editorial": "Taylor & Francis",
+  "sociedad": "ASEG",
+  "region": "Oceanía",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1999,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Revista de la ASEG"
+ },
+ {
+  "nombre": "Problems of Engineering Seismology (Вопросы инженерной сейсмологии)",
+  "openalex_id": "S4210192870",
+  "issn_l": "0132-2826",
+  "issns": [
+   "0132-2826",
+   "2311-9586"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 225,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Problemy Arktiki i Antarktiki",
+  "openalex_id": "S4210173312",
+  "issn_l": "0555-2648",
+  "issns": [
+   "0555-2648",
+   "2618-6713"
+  ],
+  "editorial": "Russian Federal Service for Hydrometeorology and Environmental Monitoring",
+  "sociedad": "AARI",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 374,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Progress in Earth and Planetary Science",
+  "openalex_id": "S2737866796",
+  "issn_l": "2197-4284",
+  "issns": [
+   "2197-4284"
+  ],
+  "editorial": "Springer Nature",
+  "sociedad": "JpGU",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 850,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Progress in Geophysics (地球物理学进展)",
+  "openalex_id": "S4210176298",
+  "issn_l": "2523-8388",
+  "issns": [
+   "2523-8388",
+   "2523-8396"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3327,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "地球物理学进展; OpenAlex sin trabajos 2025-2026"
+ },
+ {
+  "nombre": "Prospecting and Development of Oil and Gas Fields",
+  "openalex_id": "S4210194815",
+  "issn_l": "1993-9973",
+  "issns": [
+   "1993-9973",
+   "2415-332X"
+  ],
+  "editorial": "Ivano-Frankivsk National Technical University of Oil and Gas",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 247,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Publications of the Institute of Geophysics PAS, Series C",
+  "openalex_id": "S4210172422",
+  "issn_l": "0138-0117",
+  "issns": [
+   "0138-0117",
+   "2299-8020"
+  ],
+  "editorial": "",
+  "sociedad": "Institute of Geophysics PAS",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 390,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Polonia"
+ },
+ {
+  "nombre": "Publications of the Institute of Geophysics PAS: Geophysical Data Bases, Processing and Instrumentation",
+  "openalex_id": "S4210236250",
+  "issn_l": "2544-428X",
+  "issns": [
+   "2544-428X"
+  ],
+  "editorial": "",
+  "sociedad": "Institute of Geophysics PAS",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 23,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Polonia"
+ },
+ {
+  "nombre": "Pure and Applied Geophysics",
+  "openalex_id": "S78180602",
+  "issn_l": "0033-4533",
+  "issns": [
+   "0033-4533",
+   "0033-4553",
+   "1420-9136"
+  ],
+  "editorial": "Birkhäuser",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 8978,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Quaderni di Geofisica",
+  "openalex_id": "S7407075628",
+  "issn_l": "1590-2595",
+  "issns": [
+   "1590-2595",
+   "2421-5570"
+  ],
+  "editorial": "Istituto Nazionale di Geofisica e Vulcanologia",
+  "sociedad": "INGV",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 99,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Radio Science",
+  "openalex_id": "S116100596",
+  "issn_l": "0048-6604",
+  "issns": [
+   "0048-6604",
+   "1944-799X"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU / URSI",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 8731,
+  "enfoque": "principal",
+  "en_listas": [
+   "Sociedad",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Reviews of Geophysics",
+  "openalex_id": "S129102366",
+  "issn_l": "0096-1043",
+  "issns": [
+   "0096-1043",
+   "1944-9208",
+   "8755-1209"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 2730,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Revista de la Asociación Geológica Argentina",
+  "openalex_id": "S4306526862",
+  "issn_l": "0004-4822",
+  "issns": [
+   "0004-4822",
+   "1851-8249"
+  ],
+  "editorial": "",
+  "sociedad": "Asociación Geológica Argentina",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2087,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Revista Geológica de América Central",
+  "openalex_id": "S4210175528",
+  "issn_l": "0256-7024",
+  "issns": [
+   "0256-7024",
+   "2215-261X"
+  ],
+  "editorial": "University of Costa Rica",
+  "sociedad": "",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 723,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Universidad de Costa Rica"
+ },
+ {
+  "nombre": "Revista Mexicana de Ciencias Geológicas",
+  "openalex_id": "S4210173579",
+  "issn_l": "1026-8774",
+  "issns": [
+   "1026-8774",
+   "2007-2902"
+  ],
+  "editorial": "National Autonomous University of Mexico",
+  "sociedad": "",
+  "region": "Latinoamérica",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1278,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "UNAM"
+ },
+ {
+  "nombre": "Riset Geologi dan Pertambangan",
+  "openalex_id": "S4210193143",
+  "issn_l": "0125-9849",
+  "issns": [
+   "0125-9849",
+   "2354-6638"
+  ],
+  "editorial": "Indonesian Institute of Sciences",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 308,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Russian Geology and Geophysics",
+  "openalex_id": "S124442846",
+  "issn_l": "1068-7971",
+  "issns": [
+   "1068-7971",
+   "1878-030X"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3259,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Russian Journal of Earth Sciences",
+  "openalex_id": "S177820688",
+  "issn_l": "1681-1178",
+  "issns": [
+   "1681-1178",
+   "1681-1194",
+   "1681-1208"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 959,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Russian Journal of geophysical technologies",
+  "openalex_id": "S4210178361",
+  "issn_l": "2619-1563",
+  "issns": [
+   "2619-1563"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 192,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Russian Journal of Pacific Geology",
+  "openalex_id": "S39877143",
+  "issn_l": "1819-7140",
+  "issns": [
+   "1819-7140",
+   "1819-7159"
+  ],
+  "editorial": "Pleiades Publishing",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 954,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Russian Journal of Seismology",
+  "openalex_id": "S4210195482",
+  "issn_l": "2686-7907",
+  "issns": [
+   "2686-7907",
+   "2782-1609"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 211,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Science China Earth Sciences",
+  "openalex_id": "S203062545",
+  "issn_l": "1869-1897",
+  "issns": [
+   "1674-7313",
+   "1869-1897"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3440,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Scientific Contributions Oil and Gas",
+  "openalex_id": "S4210200610",
+  "issn_l": "2089-3361",
+  "issns": [
+   "2089-3361",
+   "2541-0520"
+  ],
+  "editorial": "Pusat Penelitian dan Pengembangan Teknologi Minyak dan Gas Bumi",
+  "sociedad": "LEMIGAS",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 760,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Seismic Instruments",
+  "openalex_id": "S171999549",
+  "issn_l": "0747-9239",
+  "issns": [
+   "0747-9239",
+   "1934-7871"
+  ],
+  "editorial": "Pleiades Publishing",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 738,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Seismica",
+  "openalex_id": "S4387284412",
+  "issn_l": "2816-9387",
+  "issns": [
+   "2816-9387"
+  ],
+  "editorial": "McGill University",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 318,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Acceso abierto diamante (sismología)"
+ },
+ {
+  "nombre": "Seismicheskie Pribory (Сейсмические приборы)",
+  "openalex_id": "S4210170713",
+  "issn_l": "0131-6230",
+  "issns": [
+   "0131-6230",
+   "2312-6965"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 169,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Edición rusa de Seismic Instruments"
+ },
+ {
+  "nombre": "Seismological Research Letters",
+  "openalex_id": "S183957208",
+  "issn_l": "0895-0695",
+  "issns": [
+   "0895-0695",
+   "1938-2057"
+  ],
+  "editorial": "Seismological Society of America",
+  "sociedad": "SSA",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 7242,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Seismology and Geology (地震地质)",
+  "openalex_id": "S2764844618",
+  "issn_l": "",
+  "issns": [],
+  "editorial": "",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": false,
+  "trabajos_openalex": 854,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "地震地质; OpenAlex sin trabajos 2025-2026"
+ },
+ {
+  "nombre": "Seismoprognosis Observations in the Territory of Azerbaijan",
+  "openalex_id": "S4390963330",
+  "issn_l": "2219-6641",
+  "issns": [
+   "2219-6641"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Asia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 110,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Azerbaiyán"
+ },
+ {
+  "nombre": "SOCAR Proceedings",
+  "openalex_id": "S4210230977",
+  "issn_l": "2218-6867",
+  "issns": [
+   "2218-6867",
+   "2218-8622"
+  ],
+  "editorial": "Oil Gas Scientific Research Project Institute",
+  "sociedad": "SOCAR",
+  "region": "Asia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1235,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Soil Dynamics and Earthquake Engineering",
+  "openalex_id": "S99356198",
+  "issn_l": "0267-7261",
+  "issns": [
+   "0267-7261",
+   "1879-341X"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 8450,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Sismología de ingeniería y respuesta de sitio"
+ },
+ {
+  "nombre": "Solar-Terrestrial Physics",
+  "openalex_id": "S4210204011",
+  "issn_l": "0135-3748",
+  "issns": [
+   "0135-3748",
+   "2412-4737",
+   "2500-0535",
+   "2712-9640"
+  ],
+  "editorial": "Infra-M Academic Publishing House",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 609,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Solid Earth",
+  "openalex_id": "S203396075",
+  "issn_l": "1869-9510",
+  "issns": [
+   "1869-9510",
+   "1869-9529"
+  ],
+  "editorial": "Copernicus Publications",
+  "sociedad": "EGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1322,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Solid Earth Sciences",
+  "openalex_id": "S2898290686",
+  "issn_l": "2451-912X",
+  "issns": [
+   "2451-912X"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 299,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Space Weather",
+  "openalex_id": "S166492742",
+  "issn_l": "1542-7390",
+  "issns": [
+   "1542-7390"
+  ],
+  "editorial": "American Geophysical Union",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2991,
+  "enfoque": "principal",
+  "en_listas": [
+   "Sociedad",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "SPE Journal",
+  "openalex_id": "S35794861",
+  "issn_l": "1086-055X",
+  "issns": [
+   "1086-055X",
+   "1930-0220"
+  ],
+  "editorial": "Society of Petroleum Engineers",
+  "sociedad": "SPE",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 4218,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad",
+   "Scholar Metrics"
+  ],
+  "nota": "Ingeniería de yacimientos; filtrar por geociencias"
+ },
+ {
+  "nombre": "SPE Reservoir Evaluation & Engineering",
+  "openalex_id": "S4210169321",
+  "issn_l": "1094-6470",
+  "issns": [
+   "1094-6470",
+   "1930-0212"
+  ],
+  "editorial": "",
+  "sociedad": "SPE",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1728,
+  "enfoque": "mixta",
+  "en_listas": [
+   "Sociedad",
+   "Scholar Metrics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (se publica en OnePetro); cobertura incompleta"
+ },
+ {
+  "nombre": "Studia Geophysica et Geodaetica",
+  "openalex_id": "S5444993",
+  "issn_l": "0039-3169",
+  "issns": [
+   "0039-3169",
+   "1573-1626"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": false,
+  "trabajos_openalex": 3054,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Surveys in Geophysics",
+  "openalex_id": "S194739432",
+  "issn_l": "0046-5763",
+  "issns": [
+   "0046-5763",
+   "0169-3298",
+   "1573-0956",
+   "2214-7128"
+  ],
+  "editorial": "Springer Science+Business Media",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 1657,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Tectonics",
+  "openalex_id": "S6410836",
+  "issn_l": "0278-7407",
+  "issns": [
+   "0278-7407",
+   "1944-9194"
+  ],
+  "editorial": "Wiley",
+  "sociedad": "AGU",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 5090,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Tectonophysics",
+  "openalex_id": "S195250905",
+  "issn_l": "0040-1951",
+  "issns": [
+   "0040-1951",
+   "1879-3266"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 17900,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex",
+   "Scholar Metrics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Tektonika",
+  "openalex_id": "S4387287549",
+  "issn_l": "2976-548X",
+  "issns": [
+   "2976-548X"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 61,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Acceso abierto diamante (tectónica)"
+ },
+ {
+  "nombre": "Türk Deprem Araştırma Dergisi",
+  "openalex_id": "S4210231926",
+  "issn_l": "2687-301X",
+  "issns": [
+   "2687-301X"
+  ],
+  "editorial": "Afet ve Acil Durum Yonetimi Baskanligi (AFAD)",
+  "sociedad": "AFAD",
+  "region": "Medio Oriente",
+  "acceso_abierto": false,
+  "trabajos_openalex": 195,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Turkish Journal of Earth Sciences",
+  "openalex_id": "S163601337",
+  "issn_l": "1300-0985",
+  "issns": [
+   "1300-0985",
+   "1303-619X"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Medio Oriente",
+  "acceso_abierto": true,
+  "trabajos_openalex": 814,
+  "enfoque": "mixta",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "Turquía (TÜBİTAK)"
+ },
+ {
+  "nombre": "U.S. Geological Survey Scientific Investigations Map",
+  "openalex_id": "S2764444101",
+  "issn_l": "2329-1311",
+  "issns": [
+   "2329-1311",
+   "2329-132X",
+   "2333-7923"
+  ],
+  "editorial": "United States Geological Survey",
+  "sociedad": "USGS",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 736,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Ukrainian Antarctic Journal",
+  "openalex_id": "S4210190365",
+  "issn_l": "1727-7485",
+  "issns": [
+   "1727-7485",
+   "2415-3087"
+  ],
+  "editorial": "State Institution National Antarctic Scientific Center of the Ministry of Education and Science of Ukraine",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 560,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Upstream Oil and Gas Technology",
+  "openalex_id": "S4210210466",
+  "issn_l": "2666-2604",
+  "issns": [
+   "2666-2604"
+  ],
+  "editorial": "Elsevier BV",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": false,
+  "trabajos_openalex": 92,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": "OpenAlex sin trabajos 2025-2026 (último año con datos: 2023); cobertura incompleta"
+ },
+ {
+  "nombre": "Ural Geophysical Bulletin (Уральский геофизический вестник)",
+  "openalex_id": "S4404664386",
+  "issn_l": "1991-0223",
+  "issns": [
+   "1991-0223"
+  ],
+  "editorial": "",
+  "sociedad": "",
+  "region": "Rusia",
+  "acceso_abierto": false,
+  "trabajos_openalex": 223,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Visnyk of Taras Shevchenko National University of Kyiv. Geology",
+  "openalex_id": "S4210226973",
+  "issn_l": "1728-2713",
+  "issns": [
+   "1728-2713",
+   "2079-9063"
+  ],
+  "editorial": "Taras Shevchenko National University of Kyiv",
+  "sociedad": "",
+  "region": "Europa",
+  "acceso_abierto": true,
+  "trabajos_openalex": 752,
+  "enfoque": "mixta",
+  "en_listas": [
+   "SJR Geophysics"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Volcanica",
+  "openalex_id": "S4210167754",
+  "issn_l": "2610-3540",
+  "issns": [
+   "2610-3540"
+  ],
+  "editorial": "Volcanica",
+  "sociedad": "",
+  "region": "Internacional",
+  "acceso_abierto": true,
+  "trabajos_openalex": 232,
+  "enfoque": "principal",
+  "en_listas": [
+   "SJR Geophysics",
+   "OpenAlex"
+  ],
+  "nota": ""
+ },
+ {
+  "nombre": "Well Logging Technology (测井技术)",
+  "openalex_id": "S2764747588",
+  "issn_l": "1004-1338",
+  "issns": [
+   "1004-1338"
+  ],
+  "editorial": "Xi'an Petroleum Exploration Instrument Complex",
+  "sociedad": "",
+  "region": "China",
+  "acceso_abierto": true,
+  "trabajos_openalex": 1296,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": "测井技术; OpenAlex sin trabajos 2025-2026"
+ },
+ {
+  "nombre": "Zisin (Journal of the Seismological Society of Japan)",
+  "openalex_id": "S2765014856",
+  "issn_l": "0037-1114",
+  "issns": [
+   "0037-1114",
+   "1883-9029",
+   "2186-599X"
+  ],
+  "editorial": "Seismological Society of Japan",
+  "sociedad": "Seismological Society of Japan",
+  "region": "Asia",
+  "acceso_abierto": true,
+  "trabajos_openalex": 2902,
+  "enfoque": "principal",
+  "en_listas": [
+   "OpenAlex"
+  ],
+  "nota": ""
+ }
+]

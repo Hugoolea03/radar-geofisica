@@ -63,6 +63,16 @@ def arxiv():
 
 rango = f"from_publication_date:{DESDE},to_publication_date:{HOY}"
 filas = openalex(f"primary_topic.subfield.id:subfields/1908,{rango}", "openalex-geofisica")
+# Todo lo que publican las revistas del catálogo data/revistas.json, sin importar el tema que OpenAlex les asigne
+try:
+    ids = [r["openalex_id"] for r in json.load(open(os.environ.get("REVISTAS", "data/revistas.json"))) if r.get("openalex_id") and r.get("enfoque", "principal") == "principal"]  # las mixtas entran por el subcampo Geophysics
+except Exception as e:
+    ids = []; print("aviso: sin catálogo de revistas", e)
+for i in range(0, len(ids), 50):
+    try:
+        filas += openalex(f"primary_location.source.id:{'|'.join(ids[i:i + 50])},{rango}", "openalex-revistas")
+    except Exception as e:
+        print("aviso: OpenAlex revistas", i, e)
 # Exploración y petrofísica que OpenAlex clasifica fuera del subcampo Geophysics (p. ej. ingeniería del petróleo, IEEE TGRS)
 for termino in ["seismic", "geophysical", "petrophysics", "well log", "magnetotelluric", "ground penetrating radar", "gravity magnetic"]:
     try:

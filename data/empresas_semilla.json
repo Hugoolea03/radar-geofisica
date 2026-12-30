@@ -1,0 +1,872 @@
+[
+{
+"nombre": "Saudi Aramco",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; imagen sísmica; petrofísica; I+D geofísica (EXPEC ARC)",
+"sede": "Arabia Saudita"
+},
+{
+"nombre": "ADNOC",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; petrofísica",
+"sede": "Emiratos Árabes Unidos"
+},
+{
+"nombre": "Kuwait Oil Company",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; registros",
+"sede": "Kuwait"
+},
+{
+"nombre": "QatarEnergy",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica",
+"sede": "Qatar"
+},
+{
+"nombre": "Petroleum Development Oman (PDO)",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; petrofísica",
+"sede": "Omán"
+},
+{
+"nombre": "Pemex",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; registros de pozo",
+"sede": "México"
+},
+{
+"nombre": "Petrobras",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración presal; imagen sísmica; FWI; petrofísica",
+"sede": "Brasil"
+},
+{
+"nombre": "Ecopetrol",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; petrofísica",
+"sede": "Colombia"
+},
+{
+"nombre": "YPF",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "no convencionales; sísmica; petrofísica",
+"sede": "Argentina"
+},
+{
+"nombre": "Equinor",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica 4D; CCS; datos",
+"sede": "Noruega"
+},
+{
+"nombre": "Shell",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; imagen sísmica; QI; ML/DL",
+"sede": "Reino Unido / Países Bajos"
+},
+{
+"nombre": "bp",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; imagen sísmica; FWI; DAS",
+"sede": "Reino Unido"
+},
+{
+"nombre": "ExxonMobil",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; FWI; imagen sísmica; investigación",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Chevron",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; imagen sísmica; petrofísica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "TotalEnergies",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; imagen sísmica; HPC; CCS",
+"sede": "Francia"
+},
+{
+"nombre": "Eni",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; imagen sísmica; HPC",
+"sede": "Italia"
+},
+{
+"nombre": "Repsol",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; imagen sísmica; petrofísica",
+"sede": "España"
+},
+{
+"nombre": "ConocoPhillips",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; no convencionales",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Occidental (Oxy)",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "no convencionales; CCS; sísmica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Woodside Energy",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica marina; CCS",
+"sede": "Australia"
+},
+{
+"nombre": "Santos",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; CCS",
+"sede": "Australia"
+},
+{
+"nombre": "Petronas",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; petrofísica",
+"sede": "Malasia"
+},
+{
+"nombre": "PTTEP",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica",
+"sede": "Tailandia"
+},
+{
+"nombre": "CNOOC",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración marina; sísmica",
+"sede": "China"
+},
+{
+"nombre": "ONGC",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; registros",
+"sede": "India"
+},
+{
+"nombre": "Aker BP",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; datos y digital",
+"sede": "Noruega"
+},
+{
+"nombre": "Vår Energi",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica",
+"sede": "Noruega"
+},
+{
+"nombre": "OMV",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; geotermia",
+"sede": "Austria"
+},
+{
+"nombre": "Harbour Energy",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; CCS",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Kosmos Energy",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración aguas profundas; sísmica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "APA Corporation",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Galp",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica",
+"sede": "Portugal"
+},
+{
+"nombre": "Pertamina",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; registros",
+"sede": "Indonesia"
+},
+{
+"nombre": "Sonatrach",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica",
+"sede": "Argelia"
+},
+{
+"nombre": "Pan American Energy",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica; no convencionales",
+"sede": "Argentina"
+},
+{
+"nombre": "Vista Energy",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "no convencionales; sísmica",
+"sede": "Argentina / México"
+},
+{
+"nombre": "Tecpetrol",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; no convencionales",
+"sede": "Argentina"
+},
+{
+"nombre": "PRIO",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "producción; geociencias de yacimientos",
+"sede": "Brasil"
+},
+{
+"nombre": "Hunt Oil",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Talos Energy",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración Golfo de México; sísmica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Murphy Oil",
+"categoria": "Operadora / petrolera nacional",
+"especialidades": "exploración; sísmica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "SLB",
+"categoria": "Servicios integrados",
+"especialidades": "registros de pozo; sísmica; software Petrel; DAS; procesamiento",
+"sede": "Estados Unidos / Francia"
+},
+{
+"nombre": "Halliburton",
+"categoria": "Servicios integrados",
+"especialidades": "registros de pozo; Landmark; DAS; petrofísica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Baker Hughes",
+"categoria": "Servicios integrados",
+"especialidades": "registros de pozo; petrofísica; fibra óptica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Weatherford",
+"categoria": "Servicios integrados",
+"especialidades": "registros de pozo; wireline; petrofísica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Expro",
+"categoria": "Servicios integrados",
+"especialidades": "pruebas de pozo; wireline",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Core Laboratories",
+"categoria": "Servicios integrados",
+"especialidades": "petrofísica; análisis de núcleos",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "China Oilfield Services (COSL)",
+"categoria": "Servicios integrados",
+"especialidades": "registros de pozo; sísmica marina",
+"sede": "China"
+},
+{
+"nombre": "Sinopec Oilfield Service",
+"categoria": "Servicios integrados",
+"especialidades": "sísmica; registros de pozo",
+"sede": "China"
+},
+{
+"nombre": "TAQA (Industrialization & Energy Services Co.)",
+"categoria": "Servicios integrados",
+"especialidades": "wireline; registros; servicios de pozo",
+"sede": "Arabia Saudita"
+},
+{
+"nombre": "BGP (CNPC)",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica de reflexión terrestre y marina; OBN; procesamiento",
+"sede": "China"
+},
+{
+"nombre": "Viridien",
+"categoria": "Adquisición sísmica",
+"especialidades": "procesamiento; imagen; FWI; equipos Sercel; geociencias",
+"sede": "Francia"
+},
+{
+"nombre": "Sercel",
+"categoria": "Adquisición sísmica",
+"especialidades": "equipos sísmicos; sensores; nodos",
+"sede": "Francia"
+},
+{
+"nombre": "TGS",
+"categoria": "Adquisición sísmica",
+"especialidades": "multicliente; sísmica marina y OBN; imagen; datos de pozo",
+"sede": "Noruega / Estados Unidos"
+},
+{
+"nombre": "Shearwater GeoServices",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica marina; OBN; procesamiento",
+"sede": "Noruega"
+},
+{
+"nombre": "ARGAS",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica terrestre",
+"sede": "Arabia Saudita"
+},
+{
+"nombre": "Dawson Geophysical",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica terrestre",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "SAExploration",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica terrestre y de transición",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Sinopec Geophysical Corporation",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica terrestre; procesamiento",
+"sede": "China"
+},
+{
+"nombre": "STRYDE",
+"categoria": "Adquisición sísmica",
+"especialidades": "nodos sísmicos; sísmica terrestre de alta densidad",
+"sede": "Reino Unido"
+},
+{
+"nombre": "SeaBird Exploration",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica marina; barcos fuente",
+"sede": "Noruega"
+},
+{
+"nombre": "Geospace Technologies",
+"categoria": "Adquisición sísmica",
+"especialidades": "sensores sísmicos; nodos; fibra",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "INOVA Geophysical",
+"categoria": "Adquisición sísmica",
+"especialidades": "equipos sísmicos terrestres",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "COMESA",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica terrestre; procesamiento",
+"sede": "México"
+},
+{
+"nombre": "Elnusa",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica; servicios petroleros",
+"sede": "Indonesia"
+},
+{
+"nombre": "Alpha Geo",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica terrestre",
+"sede": "India"
+},
+{
+"nombre": "Asian Energy Services",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica; servicios",
+"sede": "India"
+},
+{
+"nombre": "ENAGEO",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica terrestre",
+"sede": "Argelia"
+},
+{
+"nombre": "Integrated Data Services Ltd (IDSL)",
+"categoria": "Adquisición sísmica",
+"especialidades": "sísmica; procesamiento (NNPC)",
+"sede": "Nigeria"
+},
+{
+"nombre": "DUG Technology",
+"categoria": "Procesamiento e imagen sísmica",
+"especialidades": "procesamiento; imagen; FWI multiparámetro; HPC",
+"sede": "Australia"
+},
+{
+"nombre": "Earth Signal Processing",
+"categoria": "Procesamiento e imagen sísmica",
+"especialidades": "procesamiento sísmico",
+"sede": "Canadá"
+},
+{
+"nombre": "Explor",
+"categoria": "Procesamiento e imagen sísmica",
+"especialidades": "sísmica terrestre de alta densidad; procesamiento",
+"sede": "Canadá"
+},
+{
+"nombre": "Sound QI Solutions",
+"categoria": "Procesamiento e imagen sísmica",
+"especialidades": "procesamiento; QI; inversión",
+"sede": "Canadá"
+},
+{
+"nombre": "GeoTomo",
+"categoria": "Procesamiento e imagen sísmica",
+"especialidades": "tomografía; refracción; software de procesamiento",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Sharp Reflections",
+"categoria": "Procesamiento e imagen sísmica",
+"especialidades": "preapilado; AVO; software Pre-Stack Pro",
+"sede": "Noruega"
+},
+{
+"nombre": "Lumina Geophysical",
+"categoria": "Procesamiento e imagen sísmica",
+"especialidades": "descomposición espectral; inversión; QI",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Tesseral Technologies",
+"categoria": "Procesamiento e imagen sísmica",
+"especialidades": "modelado sísmico",
+"sede": "Canadá"
+},
+{
+"nombre": "Geophysical Insights",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "atributos sísmicos; ML (Paradise)",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "dGB Earth Sciences",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "OpendTect; atributos; ML",
+"sede": "Países Bajos"
+},
+{
+"nombre": "GeoSoftware",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "Hampson-Russell; Jason; inversión; QI",
+"sede": "Países Bajos / Estados Unidos"
+},
+{
+"nombre": "Ikon Science",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "QI; física de rocas; RokDoc",
+"sede": "Reino Unido"
+},
+{
+"nombre": "AspenTech (Subsurface Science & Engineering)",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "interpretación; petrofísica; ex Paradigm/Roxar",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "S&P Global (Kingdom)",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "interpretación Kingdom; datos",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Eliis",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "PaleoScan; interpretación",
+"sede": "Francia"
+},
+{
+"nombre": "Cegal",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "software geocientífico; Geoteric; nube",
+"sede": "Noruega"
+},
+{
+"nombre": "Rock Flow Dynamics",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "tNavigator; modelado de yacimientos",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Bluware",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "datos sísmicos en la nube; interpretación con IA",
+"sede": "Estados Unidos / Noruega"
+},
+{
+"nombre": "Earth Science Analytics",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "ML para petrofísica y sísmica (EarthNET)",
+"sede": "Noruega"
+},
+{
+"nombre": "Getech",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "métodos potenciales; geociencias y SIG",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Seequent",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "Oasis montaj; Leapfrog; geofísica cercana a superficie",
+"sede": "Nueva Zelanda"
+},
+{
+"nombre": "Kongsberg Digital",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "software de yacimientos y datos",
+"sede": "Noruega"
+},
+{
+"nombre": "Interica",
+"categoria": "Software, atributos e interpretación",
+"especialidades": "gestión de datos geocientíficos",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Scientific Drilling",
+"categoria": "Registros de pozo y petrofísica",
+"especialidades": "registros; navegación de pozos",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Gyrodata",
+"categoria": "Registros de pozo y petrofísica",
+"especialidades": "giroscopía de pozos",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "GOWell",
+"categoria": "Registros de pozo y petrofísica",
+"especialidades": "herramientas de registros de pozo",
+"sede": "China / Estados Unidos"
+},
+{
+"nombre": "Geolog International",
+"categoria": "Registros de pozo y petrofísica",
+"especialidades": "mud logging; geoquímica de superficie",
+"sede": "Italia / Países Bajos"
+},
+{
+"nombre": "Hunting PLC",
+"categoria": "Registros de pozo y petrofísica",
+"especialidades": "herramientas de pozo; disparos",
+"sede": "Reino Unido"
+},
+{
+"nombre": "China National Logging Corporation (CNLC)",
+"categoria": "Registros de pozo y petrofísica",
+"especialidades": "registros de pozo",
+"sede": "China"
+},
+{
+"nombre": "Archer",
+"categoria": "Registros de pozo y petrofísica",
+"especialidades": "wireline; servicios de pozo",
+"sede": "Noruega"
+},
+{
+"nombre": "Silixa",
+"categoria": "DAS y fibra óptica",
+"especialidades": "DAS; DTS; VSP con fibra",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Luna Innovations (OptaSense)",
+"categoria": "DAS y fibra óptica",
+"especialidades": "DAS; monitoreo",
+"sede": "Estados Unidos / Reino Unido"
+},
+{
+"nombre": "Febus Optics",
+"categoria": "DAS y fibra óptica",
+"especialidades": "DAS; DTSS",
+"sede": "Francia"
+},
+{
+"nombre": "AP Sensing",
+"categoria": "DAS y fibra óptica",
+"especialidades": "DTS; DAS",
+"sede": "Alemania"
+},
+{
+"nombre": "Sintela",
+"categoria": "DAS y fibra óptica",
+"especialidades": "DAS",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Terra15",
+"categoria": "DAS y fibra óptica",
+"especialidades": "DAS",
+"sede": "Australia"
+},
+{
+"nombre": "Aragon Photonics",
+"categoria": "DAS y fibra óptica",
+"especialidades": "DAS",
+"sede": "España"
+},
+{
+"nombre": "FiberSense",
+"categoria": "DAS y fibra óptica",
+"especialidades": "fibra óptica; sensado urbano",
+"sede": "Australia"
+},
+{
+"nombre": "Fugro",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "geofísica marina y terrestre; refracción; geotecnia; GPR",
+"sede": "Países Bajos"
+},
+{
+"nombre": "Gardline",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "geofísica marina; levantamientos",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Geometrics",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "sismógrafos de refracción; magnetometría",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "GSSI",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "GPR",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Guideline Geo",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "GPR; resistividad (MALÅ, ABEM)",
+"sede": "Suecia"
+},
+{
+"nombre": "Sensors & Software",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "GPR",
+"sede": "Canadá"
+},
+{
+"nombre": "Zonge International",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "EM; IP; MT",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Quantec Geoscience",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "MT; IP; EM",
+"sede": "Canadá"
+},
+{
+"nombre": "Dias Geophysical",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "IP 3D; MT",
+"sede": "Canadá"
+},
+{
+"nombre": "Xcalibur Multiphysics",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "gravimetría y magnetometría aérea",
+"sede": "España / Canadá"
+},
+{
+"nombre": "Sander Geophysics",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "geofísica aérea",
+"sede": "Canadá"
+},
+{
+"nombre": "Mira Geoscience",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "modelado e inversión geofísica",
+"sede": "Canadá"
+},
+{
+"nombre": "WSP (Golder)",
+"categoria": "Cercana a superficie, refracción y métodos potenciales",
+"especialidades": "geofísica ambiental e ingeniería; geotecnia",
+"sede": "Canadá"
+},
+{
+"nombre": "Fervo Energy",
+"categoria": "Minería, geotermia y CCS",
+"especialidades": "geotermia mejorada; sísmica; DAS; microsísmica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Quaise Energy",
+"categoria": "Minería, geotermia y CCS",
+"especialidades": "geotermia profunda",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Eavor",
+"categoria": "Minería, geotermia y CCS",
+"especialidades": "geotermia de circuito cerrado",
+"sede": "Canadá"
+},
+{
+"nombre": "Ormat Technologies",
+"categoria": "Minería, geotermia y CCS",
+"especialidades": "geotermia",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Zanskar",
+"categoria": "Minería, geotermia y CCS",
+"especialidades": "exploración geotérmica con IA",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "KoBold Metals",
+"categoria": "Minería, geotermia y CCS",
+"especialidades": "exploración minera con IA; geofísica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Earth AI",
+"categoria": "Minería, geotermia y CCS",
+"especialidades": "exploración minera con IA",
+"sede": "Australia"
+},
+{
+"nombre": "Ideon Technologies",
+"categoria": "Minería, geotermia y CCS",
+"especialidades": "tomografía de muones",
+"sede": "Canadá"
+},
+{
+"nombre": "Northern Lights JV",
+"categoria": "Minería, geotermia y CCS",
+"especialidades": "almacenamiento de CO2; monitoreo",
+"sede": "Noruega"
+},
+{
+"nombre": "Nanometrics",
+"categoria": "Sismología e instrumentación",
+"especialidades": "sismómetros; monitoreo sísmico",
+"sede": "Canadá"
+},
+{
+"nombre": "Güralp Systems",
+"categoria": "Sismología e instrumentación",
+"especialidades": "sismómetros",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Kinemetrics",
+"categoria": "Sismología e instrumentación",
+"especialidades": "instrumentación sísmica",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "ESG Solutions",
+"categoria": "Sismología e instrumentación",
+"especialidades": "microsísmica",
+"sede": "Canadá"
+},
+{
+"nombre": "MicroSeismic Inc.",
+"categoria": "Sismología e instrumentación",
+"especialidades": "monitoreo microsísmico",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Cognite",
+"categoria": "Tecnología e IA del subsuelo",
+"especialidades": "datos industriales; IA",
+"sede": "Noruega"
+},
+{
+"nombre": "Enverus",
+"categoria": "Tecnología e IA del subsuelo",
+"especialidades": "datos y analítica de energía",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Novi Labs",
+"categoria": "Tecnología e IA del subsuelo",
+"especialidades": "ML para no convencionales",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Think Onward (Shell)",
+"categoria": "Tecnología e IA del subsuelo",
+"especialidades": "ciencia de datos geocientífica; retos de IA",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Agile Scientific",
+"categoria": "Tecnología e IA del subsuelo",
+"especialidades": "software geocientífico abierto; formación",
+"sede": "Canadá"
+},
+{
+"nombre": "Ryder Scott",
+"categoria": "Consultoría geocientífica",
+"especialidades": "reservas; geociencias de yacimientos",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "DeGolyer and MacNaughton",
+"categoria": "Consultoría geocientífica",
+"especialidades": "reservas; geociencias",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "Netherland, Sewell & Associates",
+"categoria": "Consultoría geocientífica",
+"especialidades": "reservas; geociencias",
+"sede": "Estados Unidos"
+},
+{
+"nombre": "ERCE",
+"categoria": "Consultoría geocientífica",
+"especialidades": "consultoría de subsuelo",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Gaffney, Cline & Associates",
+"categoria": "Consultoría geocientífica",
+"especialidades": "consultoría de subsuelo",
+"sede": "Reino Unido"
+},
+{
+"nombre": "Instituto Mexicano del Petróleo (IMP)",
+"categoria": "Consultoría geocientífica",
+"especialidades": "investigación; geofísica; petrofísica",
+"sede": "México"
+}
+]
