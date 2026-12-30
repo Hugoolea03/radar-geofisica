@@ -1,0 +1,35 @@
+name: Recolectar papers y vacantes
+on:
+  schedule:
+    - cron: "10 1 * * *"    # 4:10 Arabia Saudita: papers + vacantes
+    - cron: "10 13 * * *"   # 16:10 Arabia Saudita: vacantes
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: recolectar
+  cancel-in-progress: false
+jobs:
+  recolectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Papers (OpenAlex + arXiv)
+        if: github.event.schedule != '10 13 * * *'
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python radar/papers_fetch.py 3 data/papers/latest.json || echo "papers falló"
+      - name: Vacantes (portales de empresas + JobSpy)
+        run: python radar/jobs_fetch.py data/vacantes/latest.json || echo "vacantes falló"
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "datos $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
