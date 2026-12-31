@@ -2,7 +2,7 @@
 1) Portales de las empresas de data/empresas.json con API pública (Workday, Greenhouse, Lever, SmartRecruiters,
    Ashby, Breezy, Recruitee, Personio). 2) JobSpy (LinkedIn, Indeed, Glassdoor) por términos y países.
 Uso: python3 jobs_fetch.py [salida.json] [empresas.json]"""
-import json, sys, time, datetime as dt, urllib.request, urllib.error, urllib.parse, re, xml.etree.ElementTree as ET
+import json, os, sys, time, datetime as dt, urllib.request, urllib.error, urllib.parse, re, xml.etree.ElementTree as ET
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else f"jobs_raw_{dt.date.today()}.json"
 EMP = sys.argv[2] if len(sys.argv) > 2 else "data/empresas.json"
@@ -288,6 +288,7 @@ for f in filas:
     k = (f["empresa"].lower(), f["puesto"].lower(), f["ubicacion"].lower())
     if k in vistos or (f["url"] and f["url"] in vistos): continue
     vistos.update({k, f["url"]}); unicos.append(f)
+os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
 json.dump({"generado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "portales": estado, "avisos": avisos, "rows": unicos},
           open(OUT, "w"), ensure_ascii=False)
 print(f"{len(unicos)} vacantes; portales leídos {sum(e['ok'] for e in estado)}/{len(estado)}; {len(avisos)} avisos -> {OUT}")

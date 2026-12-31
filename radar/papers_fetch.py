@@ -74,7 +74,8 @@ for i in range(0, len(ids), 50):
     except Exception as e:
         print("aviso: OpenAlex revistas", i, e)
 # Exploración y petrofísica que OpenAlex clasifica fuera del subcampo Geophysics (p. ej. ingeniería del petróleo, IEEE TGRS)
-for termino in ["seismic", "geophysical", "petrophysics", "well log", "magnetotelluric", "ground penetrating radar", "gravity magnetic"]:
+# OpenAlex pide clave (secreto OPENALEX_API_KEY) para búsquedas por palabra; sin ella se usan solo filtros
+for termino in (["seismic", "geophysical", "petrophysics", "well log", "magnetotelluric", "ground penetrating radar", "gravity magnetic"] if os.environ.get("OPENALEX_API_KEY") else []):
     try:
         filas += openalex(rango, "openalex-palabras", termino)
     except Exception as e:
@@ -85,5 +86,6 @@ for f in filas:
     k = f.get("doi") or f["id"]
     if k in vistos or f["id"] in vistos: continue
     vistos.update({k, f["id"]}); unicos.append(f)
+os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
 json.dump({"generado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "desde": str(DESDE), "rows": unicos}, open(OUT, "w"), ensure_ascii=False)
 print(f"{len(unicos)} papers ({sum(1 for f in unicos if f['abstract'])} con abstract) desde {DESDE} -> {OUT}")
