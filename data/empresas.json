@@ -39,6 +39,19 @@
   "nota": "Solo formulario para subir CV; sin vacantes publicadas ni ATS. El sitio exige User-Agent de navegador completo."
  },
  {
+  "nombre": "Avalon Sciences",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "herramientas sísmicas de pozo; VSP; microsísmica",
+  "sede": "Reino Unido",
+  "web": "https://avalonsciences.com/",
+  "empleo_url": "https://avalonsciences.com/careers/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "'No current vacancies' al revisarlo."
+ },
+ {
   "nombre": "BGP (CNPC)",
   "categoria": "Adquisición sísmica",
   "especialidades": "sísmica de reflexión terrestre y marina; OBN; procesamiento",
@@ -50,6 +63,19 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Página de reclutamiento estática; anuncios por proyecto con envío de CV por email. Sin ATS."
+ },
+ {
+  "nombre": "Collier Geophysics",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica de refracción e ingeniería; geofísica somera",
+  "sede": "EE. UU.",
+  "web": "https://colliergeophysics.com/",
+  "empleo_url": "https://colliergeophysics.com/careers/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": ""
  },
  {
   "nombre": "COMESA",
@@ -65,6 +91,19 @@
   "nota": "Paraestatal mexicana en proceso de desincorporación por disolución (Cuenta Pública 2024); www.comesa.com.mx no respondió. No se encontró portal."
  },
  {
+  "nombre": "COSL (China Oilfield Services) – Geofísica",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica marina; buques sísmicos; procesamiento",
+  "sede": "China",
+  "web": "https://www.cosl.com.cn/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "División de geofísica de una empresa de servicios grande; no se halló portal de empleo."
+ },
+ {
   "nombre": "Dawson Geophysical",
   "categoria": "Adquisición sísmica",
   "especialidades": "sísmica terrestre",
@@ -76,6 +115,19 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "No se halló portal de empleo; dawson3d.com no respondió. Wilks Brothers controla ~80% de la empresa."
+ },
+ {
+  "nombre": "DMT Group",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica de reflexión terrestre; sismógrafo SUMMIT; geoingeniería",
+  "sede": "Alemania",
+  "web": "https://www.dmt-group.com/",
+  "empleo_url": "https://www.dmt-group.com/en/careers/welcome-to-the-dmt-job-board/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Grupo TÜV NORD; ATS no identificado."
  },
  {
   "nombre": "Elnusa",
@@ -106,6 +158,71 @@
   "nota": "No se halló sitio oficial accesible (enageo.com no respondió). Publica en Emploitic (página de empresa, responde 200); también acepta CV en recrutement@enageo.com."
  },
  {
+  "nombre": "Fleet Space Technologies (ex-HiSeis)",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica pasiva de ruido ambiental (ExoSphere); exploración minera",
+  "sede": "Australia",
+  "web": "https://www.fleetspace.com/",
+  "empleo_url": "https://www.fleetspace.com/careers",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "hiseis.com redirige a fleetspace.com. No se detectó ATS."
+ },
+ {
+  "nombre": "Geo Marine Survey Systems",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "fuentes sísmicas de alta resolución (sparker) y streamers",
+  "sede": "Países Bajos",
+  "web": "https://ww2.geosys.nl/en",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Fabricante."
+ },
+ {
+  "nombre": "Geofizyka Toruń",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica terrestre 2D/3D; nodos; procesamiento",
+  "sede": "Polonia",
+  "web": "https://www.geofizyka.pl/",
+  "empleo_url": "https://www.geofizyka.pl/career/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Pedido de 30 000 nodos STRYDE, dic. 2026."
+ },
+ {
+  "nombre": "Geophysik GGD",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica de reflexión terrestre; VSP; sísmica de ingeniería",
+  "sede": "Alemania",
+  "web": "https://www.geophysik-ggd.com/",
+  "empleo_url": "https://www.geophysik-ggd.com/jobs_DE.html.php",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Leipzig."
+ },
+ {
+  "nombre": "GeoSIG",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sismómetros y acelerómetros",
+  "sede": "Suiza",
+  "web": "https://www.geosig.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Fabricante."
+ },
+ {
   "nombre": "Geospace Technologies",
   "categoria": "Adquisición sísmica",
   "especialidades": "sensores sísmicos; nodos; fibra",
@@ -122,6 +239,58 @@
   "nota": "Paycom en iframe de geospace.com/company/careers/; la página también tiene portales de las filiales Aquana y Quantum Technology Sciences."
  },
  {
+  "nombre": "Geotomographie GmbH",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "fuentes y receptores sísmicos de pozo; tomografía crosshole",
+  "sede": "Alemania",
+  "web": "https://www.geotomographie.de/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Fabricante y servicios."
+ },
+ {
+  "nombre": "GEOVision Geophysical Services",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica de refracción e ingeniería; registros geofísicos de pozo",
+  "sede": "EE. UU.",
+  "web": "https://geovision.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Cloudflare bloquea curl; no se confirmó página de empleo."
+ },
+ {
+  "nombre": "Global Geophysical Services",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica terrestre; nodos NuSeis; zonas de transición; sísmica pasiva",
+  "sede": "EE. UU.",
+  "web": "https://www.globalgeophysical.com/",
+  "empleo_url": "https://www.globalgeophysical.com/careers",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "'Global Geophysical 2.0' sigue activa; postulación por correo, sin ATS."
+ },
+ {
+  "nombre": "inApril",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "fabricante y renta de nodos OBN; manejo de nodos",
+  "sede": "Noruega",
+  "web": "https://www.inapril.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Oslo y Houston; no se vio portal de empleo."
+ },
+ {
   "nombre": "INOVA Geophysical",
   "categoria": "Adquisición sísmica",
   "especialidades": "equipos sísmicos terrestres",
@@ -135,6 +304,19 @@
   "nota": "Vacantes como páginas propias (/positions/...) con enlaces a Indeed; sin ATS con API."
  },
  {
+  "nombre": "Institute of Mine Seismology (IMS)",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "monitoreo microsísmico en minas",
+  "sede": "Australia",
+  "web": "https://www.imseismology.org/",
+  "empleo_url": "https://www.imseismology.org/careers/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sede por confirmar (Australia/Sudáfrica)."
+ },
+ {
   "nombre": "Integrated Data Services Ltd (IDSL)",
   "categoria": "Adquisición sísmica",
   "especialidades": "sísmica; procesamiento (NNPC)",
@@ -146,6 +328,144 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "IDSL fue renombrada NNPC Energy Services Ltd (EnServ) en nov-2022 al fusionarse con NOFS y FES; usa el portal de NNPC."
+ },
+ {
+  "nombre": "MAGE (Marine Arctic Geological Expedition)",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica marina 2D/3D en el Ártico; buques sísmicos",
+  "sede": "Rusia",
+  "web": "https://mage.ru/ru/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sin portal de empleo en inglés; tiene formulario de prácticas."
+ },
+ {
+  "nombre": "MIND Technology (Seamap)",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "controladores de fuente y equipos sísmicos marinos; sonar",
+  "sede": "EE. UU.",
+  "web": "https://mind-technology.com/",
+  "empleo_url": "https://mind-technology.com/about/employment/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sin vacantes abiertas al revisarlo; el Teamtailor 'mind' es de otra empresa."
+ },
+ {
+  "nombre": "MoHo srl (Tromino)",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica pasiva HVSR; sismógrafos de ingeniería",
+  "sede": "Italia",
+  "web": "https://moho.world/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Fabricante."
+ },
+ {
+  "nombre": "Paragon Geophysical Services",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica terrestre 2D/3D",
+  "sede": "EE. UU.",
+  "web": "https://paragongeo.com/",
+  "empleo_url": "https://recruiting.paylocity.com/recruiting/jobs/All/1e2cdc2a-cd96-42c5-9651-e073052b4d2a/Paragon-Geophysical-Services-Inc",
+  "ats": "otro",
+  "ats_param": {
+   "plataforma": "paylocity",
+   "empresa": "1e2cdc2a-cd96-42c5-9651-e073052b4d2a",
+   "api": "https://recruiting.paylocity.com/recruiting/v2/api/feed/jobs/1e2cdc2a-cd96-42c5-9651-e073052b4d2a"
+  },
+  "verificado": true,
+  "vacantes_api": 0,
+  "nota": "Wichita, KS. Feed JSON de Paylocity válido (0 vacantes hoy)."
+ },
+ {
+  "nombre": "Paulsson Inc.",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "VSP y sísmica de pozo con fibra óptica",
+  "sede": "EE. UU.",
+  "web": "https://www.paulsson.com/",
+  "empleo_url": "https://www.paulsson.com/careers-with-paulsson",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sin vacantes abiertas al revisarlo."
+ },
+ {
+  "nombre": "Polaris Geo",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica terrestre 2D/3D; diseño 3D; campamentos y logística",
+  "sede": "Canadá",
+  "web": "https://www.polarisgeo.com/",
+  "empleo_url": "https://www.polarisgeo.com/contact-us.html",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Calgary; la página 'Work with us' es el formulario de contacto."
+ },
+ {
+  "nombre": "Prospectiuni",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica terrestre; procesamiento",
+  "sede": "Rumanía",
+  "web": "https://www.prospectiuni.com/",
+  "empleo_url": "https://www.prospectiuni.com/ro/jobs",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Postulación por correo."
+ },
+ {
+  "nombre": "PXGEO",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "OBN; sísmica marina de fondo oceánico",
+  "sede": "Emiratos Árabes Unidos",
+  "web": "https://www.pxgeo.com/",
+  "empleo_url": "https://apply.workable.com/pxgeo/",
+  "ats": "otro",
+  "ats_param": {
+   "plataforma": "workable",
+   "empresa": "pxgeo",
+   "api": "https://apply.workable.com/api/v3/accounts/pxgeo/jobs"
+  },
+  "verificado": true,
+  "vacantes_api": 1,
+  "nota": "Workable: POST a la API v3 con {\"query\":\"\"}; el endpoint widget v1 dio 404. Contratos OBN con Petrobras 2026."
+ },
+ {
+  "nombre": "Raspberry Shake",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sismógrafos de bajo costo",
+  "sede": "Panamá",
+  "web": "https://raspberryshake.org/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Fabricante; sede por confirmar."
+ },
+ {
+  "nombre": "Realtimeseismic",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "QC de adquisición sísmica; supervisión de campo; capacitación",
+  "sede": "Australia",
+  "web": "https://realtimeseismic.com/",
+  "empleo_url": "https://realtimeseismic.com/careers/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Oficinas en Francia (Pau) y Reino Unido (Aberdeen); no se detectó ATS."
  },
  {
   "nombre": "SAExploration",
@@ -172,6 +492,32 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Página propia con vacantes y convocatorias; postulación por correo (crewing@). Requiere raspar."
+ },
+ {
+  "nombre": "Seismic Source Co.",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "controladores de fuente sísmica; sismógrafos de ingeniería",
+  "sede": "EE. UU.",
+  "web": "https://seismicsource.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Fabricante; no se vio portal de empleo."
+ },
+ {
+  "nombre": "Seismos",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "monitoreo acústico/sísmico de fracturas; sensado en pozos",
+  "sede": "EE. UU.",
+  "web": "https://www.seismos.com/",
+  "empleo_url": "https://www.seismos.com/careers",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se detectó ATS."
  },
  {
   "nombre": "Sercel",
@@ -217,6 +563,19 @@
   "nota": "Recluta vía el portal central de Sinopec (中国石化招聘网站), en chino; no se encontró sitio web propio verificable."
  },
  {
+  "nombre": "SmartSolo (DTCC)",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "nodos sísmicos terrestres y marinos",
+  "sede": "China",
+  "web": "https://smartsolo.com/",
+  "empleo_url": "https://blog.smartsolo.com/careers/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Fabricante de nodos; también tiene oficina en Houston."
+ },
+ {
   "nombre": "STRYDE",
   "categoria": "Adquisición sísmica",
   "especialidades": "nodos sísmicos; sísmica terrestre de alta densidad",
@@ -230,6 +589,45 @@
   "verificado": true,
   "vacantes_api": 0,
   "nota": "El XML de Personio (.de y .com) respondió válido pero sin vacantes hoy."
+ },
+ {
+  "nombre": "Sunfull Geophysical",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "geófonos e hidrófonos",
+  "sede": "China",
+  "web": "https://www.sunfull.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Fabricante (Weihai)."
+ },
+ {
+  "nombre": "Teledyne Marine (Teledyne Geophysical / Bolt)",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "hidrófonos, streamers y fuentes de aire comprimido",
+  "sede": "EE. UU.",
+  "web": "https://www.teledynemarine.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se pudo identificar el tenant de Workday."
+ },
+ {
+  "nombre": "Terrex Seismic",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sísmica terrestre; energía y minería",
+  "sede": "Australia",
+  "web": "https://www.terrexseismic.com/",
+  "empleo_url": "https://www.terrexseismic.com/careers.html",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "El board 'terrex' de Greenhouse es de otra empresa."
  },
  {
   "nombre": "TGS",
@@ -247,6 +645,19 @@
   "nota": "SuccessFactors (sapsf.eu); el feed RSS público respondió con 19 vacantes (XML, no JSON)."
  },
  {
+  "nombre": "Velseis",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "adquisición y procesamiento sísmico; alta resolución para minería y carbón",
+  "sede": "Australia",
+  "web": "https://www.velseis.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
   "nombre": "Viridien",
   "categoria": "Adquisición sísmica",
   "especialidades": "procesamiento; imagen; FWI; equipos Sercel; geociencias",
@@ -262,6 +673,19 @@
   "verificado": true,
   "vacantes_api": 72,
   "nota": "Antes CGG; incluye Sercel."
+ },
+ {
+  "nombre": "Wireless Seismic",
+  "categoria": "Adquisición sísmica",
+  "especialidades": "sistemas de registro sísmico inalámbrico",
+  "sede": "EE. UU.",
+  "web": "https://wirelessseismic.com/",
+  "empleo_url": "https://wirelessseismic.com/careers/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Fabricante; postulación por correo."
  },
  {
   "nombre": "Dias Geophysical",
@@ -326,6 +750,19 @@
   "nota": "Página de empleo hallada en búsqueda; da 403 a curl. Candidaturas a careers@geometrics.com. Pertenece a OYO."
  },
  {
+  "nombre": "Geoxyz",
+  "categoria": "Cercana a superficie, refracción y métodos potenciales",
+  "especialidades": "levantamientos geofísicos e hidrográficos marinos, UXO",
+  "sede": "Bélgica",
+  "web": "https://www.geoxyz.eu",
+  "empleo_url": "https://jobs.geoxyz.be/en",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": ""
+ },
+ {
   "nombre": "GSSI",
   "categoria": "Cercana a superficie, refracción y métodos potenciales",
   "especialidades": "GPR",
@@ -366,6 +803,22 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Página propia; postulación por email (jobs@). Sin ATS."
+ },
+ {
+  "nombre": "Ocean Infinity",
+  "categoria": "Cercana a superficie, refracción y métodos potenciales",
+  "especialidades": "levantamientos marinos e hidrográficos autónomos, geofísica marina",
+  "sede": "Reino Unido / Estados Unidos",
+  "web": "https://oceaninfinity.com",
+  "empleo_url": "https://apply.workable.com/ocean-infinity/",
+  "ats": "otro",
+  "ats_param": {
+   "plataforma": "workable",
+   "empresa": "ocean-infinity"
+  },
+  "verificado": true,
+  "vacantes_api": 19,
+  "nota": "API Workable v3 (POST /api/v3/accounts/ocean-infinity/jobs). Absorbió MMT."
  },
  {
   "nombre": "Quantec Geoscience",
@@ -443,6 +896,19 @@
   "nota": "BambooHR; el JSON /careers/list dio totalCount=25. Opera como Xcalibur Smart Mapping."
  },
  {
+  "nombre": "XOCEAN",
+  "categoria": "Cercana a superficie, refracción y métodos potenciales",
+  "especialidades": "hidrografía con embarcaciones no tripuladas",
+  "sede": "Irlanda",
+  "web": "https://xocean.com",
+  "empleo_url": "https://xocean.com/careers/",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": ""
+ },
+ {
   "nombre": "Zonge International",
   "categoria": "Cercana a superficie, refracción y métodos potenciales",
   "especialidades": "EM; IP; MT",
@@ -454,6 +920,19 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Sin página de empleo encontrada."
+ },
+ {
+  "nombre": "Computer Modelling Group (CMG)",
+  "categoria": "Consultoría geocientífica",
+  "especialidades": "simulación de yacimientos",
+  "sede": "Canadá",
+  "web": "https://www.cmgl.ca",
+  "empleo_url": "https://www.cmgl.ca/careers",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Vacantes en su sitio."
  },
  {
   "nombre": "DeGolyer and MacNaughton",
@@ -512,6 +991,19 @@
   "nota": "No se halló bolsa de trabajo del IMP; imp.mx responde, pero no se vio sección de empleo. Revisar convocatorias en gob.mx/imp."
  },
  {
+  "nombre": "KAPPA Engineering",
+  "categoria": "Consultoría geocientífica",
+  "especialidades": "análisis de pruebas de pozo y transitorios de presión (software)",
+  "sede": "Francia",
+  "web": "https://www.kappaeng.com",
+  "empleo_url": "https://www.kappaeng.com/careers",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Postulación por correo."
+ },
+ {
   "nombre": "Netherland, Sewell & Associates",
   "categoria": "Consultoría geocientífica",
   "especialidades": "reservas; geociencias",
@@ -523,6 +1015,19 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Sitio da 403 a curl; sin página de empleo encontrada."
+ },
+ {
+  "nombre": "RPS (Tetra Tech)",
+  "categoria": "Consultoría geocientífica",
+  "especialidades": "consultoría geocientífica, geofísica, ambiental",
+  "sede": "Reino Unido",
+  "web": "https://www.rpsgroup.com",
+  "empleo_url": "https://rpsgroup.csod.com/ux/ats/careersite/1/home?c=rpsgroup",
+  "ats": "cornerstone",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Cornerstone OnDemand; RPS es de Tetra Tech desde 2023."
  },
  {
   "nombre": "Ryder Scott",
@@ -654,6 +1159,97 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Su web no tiene página de empleo; solo se vio un aviso viejo (2019). Revisar LinkedIn."
+ },
+ {
+  "nombre": "CENAPRED",
+  "categoria": "Investigación y gobierno",
+  "especialidades": "riesgo sísmico y volcánico, instrumentación",
+  "sede": "México",
+  "web": "https://www.gob.mx/cenapred",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Plazas vía Servicio Profesional de Carrera (TrabajaEn)."
+ },
+ {
+  "nombre": "Centro de Geociencias, UNAM (Juriquilla)",
+  "categoria": "Investigación y gobierno",
+  "especialidades": "geofísica, geología, geoquímica",
+  "sede": "México",
+  "web": "https://tellus.geociencias.unam.mx",
+  "empleo_url": "https://tellus.geociencias.unam.mx/",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Convocatorias de plazas en PDF."
+ },
+ {
+  "nombre": "CICESE (División de Ciencias de la Tierra)",
+  "categoria": "Investigación y gobierno",
+  "especialidades": "geofísica aplicada, sismología, métodos potenciales",
+  "sede": "México",
+  "web": "https://www.cicese.edu.mx",
+  "empleo_url": "https://www.cicese.edu.mx/",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Bolsa de trabajo con PDFs en /resultados/getPDFBolsaTrabajo/{id}; el sitio no respondió a curl."
+ },
+ {
+  "nombre": "INEEL (Instituto Nacional de Electricidad y Energías Limpias)",
+  "categoria": "Investigación y gobierno",
+  "especialidades": "geotermia, exploración geofísica para energía",
+  "sede": "México",
+  "web": "https://www.ineel.mx",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sin bolsa en línea localizada."
+ },
+ {
+  "nombre": "Instituto de Geofísica, UNAM",
+  "categoria": "Investigación y gobierno",
+  "especialidades": "sismología, geomagnetismo, exploración, vulcanología, geotermia",
+  "sede": "México",
+  "web": "https://www.geofisica.unam.mx",
+  "empleo_url": "https://www.geofisica.unam.mx/",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Publica convocatorias de plazas en PDF en /docs/."
+ },
+ {
+  "nombre": "Secretaría de Energía (SENER)",
+  "categoria": "Investigación y gobierno",
+  "especialidades": "regulación y política de hidrocarburos",
+  "sede": "México",
+  "web": "https://www.gob.mx/sener",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Convocatorias publicadas en el DOF (dof.gob.mx/vacantes)."
+ },
+ {
+  "nombre": "Servicio Geológico Mexicano (SGM)",
+  "categoria": "Investigación y gobierno",
+  "especialidades": "cartografía geológica, geofísica aérea y terrestre, geoquímica",
+  "sede": "México",
+  "web": "https://www.sgm.gob.mx",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se localizaron convocatorias de plazas en línea."
  },
  {
   "nombre": "Earth AI",
@@ -863,6 +1459,19 @@
   "nota": "careers.chevron.com (Radancy) redirige a Workday para postular; API OK."
  },
  {
+  "nombre": "Citla Energy",
+  "categoria": "Operadora / petrolera nacional",
+  "especialidades": "E&P aguas someras (Cuenca Salina del Istmo)",
+  "sede": "México",
+  "web": "https://www.citlaenergy.com",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sin sección de empleo en su sitio."
+ },
+ {
   "nombre": "CNOOC",
   "categoria": "Operadora / petrolera nacional",
   "especialidades": "exploración marina; sísmica",
@@ -999,6 +1608,19 @@
   "nota": "Hunt Oil remite a Hunt Consolidated; ambos sitios bloquean bots (Cloudflare 403). ATS no identificado."
  },
  {
+  "nombre": "Jaguar Exploración y Producción",
+  "categoria": "Operadora / petrolera nacional",
+  "especialidades": "E&P terrestre (Tamaulipas, Veracruz, Tabasco); programa Jaguar Academy",
+  "sede": "México",
+  "web": "",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se encontró sitio oficial."
+ },
+ {
   "nombre": "Kosmos Energy",
   "categoria": "Operadora / petrolera nacional",
   "especialidades": "exploración aguas profundas; sísmica",
@@ -1126,6 +1748,19 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Portal propio (también app MyPertamina). ATS no identificado; sin API pública."
+ },
+ {
+  "nombre": "PetroBal",
+  "categoria": "Operadora / petrolera nacional",
+  "especialidades": "E&P (Grupo Bal; ex Fieldwood México, campo Ichalkil-Pokoch)",
+  "sede": "México",
+  "web": "",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se encontró sitio ni bolsa."
  },
  {
   "nombre": "Petrobras",
@@ -1392,6 +2027,32 @@
   "nota": "SuccessFactors; el RSS público respondió con 20 ítems (tope por consulta; usar keywords). trabajar.ypf.com y ypf.com no respondieron desde aquí."
  },
  {
+  "nombre": "Absolute Imaging",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "procesamiento terrestre y marino; PSDM; modelado somero",
+  "sede": "Canadá",
+  "web": "https://www.absoluteimaging.ca/",
+  "empleo_url": "https://www.absoluteimaging.ca/careers/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Postulación por correo."
+ },
+ {
+  "nombre": "Divestco",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "procesamiento sísmico; biblioteca de datos; software",
+  "sede": "Canadá",
+  "web": "https://www.divestco.com/",
+  "empleo_url": "https://www.divestco.com/careers/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Postulación por correo."
+ },
+ {
   "nombre": "DUG Technology",
   "categoria": "Procesamiento e imagen sísmica",
   "especialidades": "procesamiento; imagen; FWI multiparámetro; HPC",
@@ -1433,6 +2094,84 @@
   "nota": "explor.net no tiene sección de empleo; solo info@explor.net y LinkedIn."
  },
  {
+  "nombre": "Fairfield Geotechnologies",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "multicliente 3D terrestre; procesamiento e imagen",
+  "sede": "EE. UU.",
+  "web": "https://fairfieldgeo.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Distinta de Magseis Fairfield (TGS); no se vio portal de empleo."
+ },
+ {
+  "nombre": "Geoex MCG",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "multicliente marino; reprocesamiento",
+  "sede": "Noruega",
+  "web": "https://geoexmcg.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Oficinas en Noruega, Reino Unido, EE. UU. y Australia."
+ },
+ {
+  "nombre": "Geogiga Technology",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "software de sísmica somera (refracción, MASW)",
+  "sede": "Canadá",
+  "web": "https://www.geogiga.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
+  "nombre": "Geomage",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "procesamiento terrestre y marino; MultiFocusing; software g-Platform",
+  "sede": "",
+  "web": "https://www.geomage.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sede por confirmar; no se vio portal de empleo."
+ },
+ {
+  "nombre": "GeoPartners Ltd",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "consultoría geofísica; adquisición y procesamiento marino multicliente",
+  "sede": "Reino Unido",
+  "web": "https://www.geopartnersltd.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
+  "nombre": "Geophysical Pursuit (GPI)",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "multicliente sísmico terrestre",
+  "sede": "EE. UU.",
+  "web": "https://geopursuit.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Houston; no se vio portal de empleo."
+ },
+ {
   "nombre": "GeoTomo",
   "categoria": "Procesamiento e imagen sísmica",
   "especialidades": "tomografía; refracción; software de procesamiento",
@@ -1444,6 +2183,38 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Empresa pequeña de software; sin página de empleo encontrada."
+ },
+ {
+  "nombre": "Katalyst Data Management",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "gestión, transcripción y reprocesamiento de datos sísmicos",
+  "sede": "Canadá",
+  "web": "https://katalystdm.com/",
+  "empleo_url": "https://katalystdm.com/about-us/data-management-careers/",
+  "ats": "otro",
+  "ats_param": {
+   "plataforma": "adp",
+   "cid": "bac9de56-9737-42ae-8a5c-ec456daa802e",
+   "ccId": "19000101_000001",
+   "lang": "en_US",
+   "api": "https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions?cid=bac9de56-9737-42ae-8a5c-ec456daa802e&ccId=19000101_000001&lang=en_US&$top=100"
+  },
+  "verificado": true,
+  "vacantes_api": 4,
+  "nota": "API JSON de ADP Workforce Now válida."
+ },
+ {
+  "nombre": "Key Seismic Solutions",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "procesamiento sísmico terrestre",
+  "sede": "Canadá",
+  "web": "https://www.keyseismic.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
  },
  {
   "nombre": "Lumina Geophysical",
@@ -1459,6 +2230,139 @@
   "nota": "Página propia ('carrers' con errata) con vacantes y formulario o email; sin ATS. Curl recibe 403 y solo se leyó con WebFetch."
  },
  {
+  "nombre": "Lynx Information Systems",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "carga y QC de datos sísmicos; reprocesamiento; SIG",
+  "sede": "Reino Unido",
+  "web": "https://lynxinfo.co.uk/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
+  "nombre": "Parallel Geoscience",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "software de procesamiento sísmico (SPW)",
+  "sede": "",
+  "web": "https://parallelgeo.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sede por confirmar; no se vio portal de empleo."
+ },
+ {
+  "nombre": "Pulse Seismic",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "biblioteca de datos sísmicos (licenciamiento)",
+  "sede": "Canadá",
+  "web": "https://pulseseismic.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
+  "nombre": "Quantum Geophysical",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "AVO; inversión sísmica; acondicionamiento de datos; métodos sísmicos someros",
+  "sede": "México",
+  "web": "https://quantumgeophysical.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
+  "nombre": "Resolve GeoSciences",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "QC y análisis de datos sísmicos; software",
+  "sede": "EE. UU.",
+  "web": "https://resolvegeo.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
+  "nombre": "Rock Solid Images",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "inversión sísmica; física de rocas; QI",
+  "sede": "",
+  "web": "https://rocksolidimages.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sede por confirmar; no se vio portal de empleo."
+ },
+ {
+  "nombre": "S-Cube (XWI)",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "FWI; imagen sísmica de alta resolución",
+  "sede": "Reino Unido",
+  "web": "https://www.s-cube.com/",
+  "empleo_url": "https://www.s-cube.com/careers",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se detectó ATS."
+ },
+ {
+  "nombre": "Searcher Seismic",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "multicliente; reprocesamiento sísmico",
+  "sede": "Australia",
+  "web": "https://searcherseismic.com/",
+  "empleo_url": "https://searcherseismic.bamboohr.com/careers",
+  "ats": "otro",
+  "ats_param": {
+   "plataforma": "bamboohr",
+   "empresa": "searcherseismic"
+  },
+  "verificado": true,
+  "vacantes_api": 0,
+  "nota": "El JSON de BambooHR es válido (0 vacantes). La web bloquea curl con 403."
+ },
+ {
+  "nombre": "Seismic Exchange (SEI)",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "corretaje y licenciamiento de datos sísmicos; reprocesamiento",
+  "sede": "EE. UU.",
+  "web": "https://www.seismicexchange.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
+  "nombre": "Seitel",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "biblioteca multicliente terrestre; reprocesamiento",
+  "sede": "EE. UU.",
+  "web": "https://www.seitel.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
   "nombre": "Sharp Reflections",
   "categoria": "Procesamiento e imagen sísmica",
   "especialidades": "preapilado; AVO; software Pre-Stack Pro",
@@ -1470,6 +2374,19 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Página propia; sin vacantes al revisar y sin ATS."
+ },
+ {
+  "nombre": "Signature Seismic Processing",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "procesamiento terrestre 2D/3D; multicomponente; profundidad",
+  "sede": "Canadá",
+  "web": "https://www.signatureseismic.com/",
+  "empleo_url": "https://www.signatureseismic.com/about-us/careers",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": ""
  },
  {
   "nombre": "Sound QI Solutions",
@@ -1485,6 +2402,19 @@
   "nota": "Sin página de empleo en su web; solo se vio un aviso en jobs.ca (Senior Software Developer)."
  },
  {
+  "nombre": "Sterling Seismic Services",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "procesamiento de sísmica de pozo (VSP); reprocesamiento",
+  "sede": "EE. UU.",
+  "web": "https://www.sterlingseismic.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Littleton, CO; no se vio portal de empleo."
+ },
+ {
   "nombre": "Tesseral Technologies",
   "categoria": "Procesamiento e imagen sísmica",
   "especialidades": "modelado sísmico",
@@ -1496,6 +2426,45 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Tesseral Technologies Inc. (Calgary, Tesseral Pro). tesseral-geo.com no respondió; no se halló web ni portal de empleo confirmados."
+ },
+ {
+  "nombre": "VSProwess",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "procesamiento de VSP; modelado previo",
+  "sede": "Reino Unido",
+  "web": "https://vsprowess.com/",
+  "empleo_url": "",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se vio portal de empleo."
+ },
+ {
+  "nombre": "Z-Terra",
+  "categoria": "Procesamiento e imagen sísmica",
+  "especialidades": "imagen sísmica de profundidad; FWI; procesamiento",
+  "sede": "EE. UU.",
+  "web": "https://www.z-terra.com/",
+  "empleo_url": "https://www.z-terra.com/careers/",
+  "ats": "desconocido",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Postulación por correo."
+ },
+ {
+  "nombre": "Applied Petroleum Technology (APT)",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "geoquímica del petróleo, bioestratigrafía, modelado de cuencas",
+  "sede": "Noruega",
+  "web": "https://www.apt-int.com",
+  "empleo_url": "https://www.apt-int.com/careers",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sin vacantes al revisar; candidaturas espontáneas."
  },
  {
   "nombre": "Archer",
@@ -1513,6 +2482,19 @@
   "nota": "ATS Recman (archerwell.recman.no -> recman.io), página con JS; sin API pública probada."
  },
  {
+  "nombre": "Cathedral Energy Services",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "perforación direccional, MWD/RSS",
+  "sede": "Canadá",
+  "web": "https://www.cathedralenergyservices.com",
+  "empleo_url": "https://www.cathedralenergyservices.com/careers",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sitio bloquea curl (403)."
+ },
+ {
   "nombre": "China National Logging Corporation (CNLC)",
   "categoria": "Registros de pozo y petrofísica",
   "especialidades": "registros de pozo",
@@ -1524,6 +2506,35 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Filial de CNPC; recluta por la plataforma de CNPC (buscar 中油测井); el sitio responde 412 a curl."
+ },
+ {
+  "nombre": "Corva",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "datos de perforación en tiempo real, geonavegación, analítica",
+  "sede": "Estados Unidos",
+  "web": "https://www.corva.ai",
+  "empleo_url": "https://ats.rippling.com/corva/jobs",
+  "ats": "otro",
+  "ats_param": {
+   "plataforma": "rippling",
+   "empresa": "corva"
+  },
+  "verificado": true,
+  "vacantes_api": 31,
+  "nota": ""
+ },
+ {
+  "nombre": "Excellence Logging",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "mud logging, geología de pozo, análisis de gas avanzado",
+  "sede": "Reino Unido / internacional",
+  "web": "https://www.exlog.com",
+  "empleo_url": "https://www.exlog.com/careers",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": ""
  },
  {
   "nombre": "Geolog International",
@@ -1540,6 +2551,19 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "JazzHR (applytojob), con vacantes listadas en HTML; no tiene API pública sin clave."
+ },
+ {
+  "nombre": "Geomark Research",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "geoquímica de petróleo y gas, análisis de fluidos",
+  "sede": "Estados Unidos",
+  "web": "https://www.geomarkresearch.com",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se encontró página de empleo."
  },
  {
   "nombre": "GOWell",
@@ -1585,6 +2609,103 @@
   "nota": "La bolsa de empleo se carga con JS (pestañas Americas & EMEA / Asia Pacific); no se identificó el ATS."
  },
  {
+  "nombre": "Intertek (Westport Technology Center)",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "laboratorios PVT, análisis de núcleos y fluidos, geoquímica",
+  "sede": "Reino Unido",
+  "web": "https://www.intertek.com",
+  "empleo_url": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
+  "ats": "oracle",
+  "ats_param": {
+   "host": "hcog.fa.em2.oraclecloud.com",
+   "site": "CX_2001"
+  },
+  "verificado": true,
+  "vacantes_api": 348,
+  "nota": "Portal global de Intertek (todas las industrias); filtrar petróleo/laboratorio."
+ },
+ {
+  "nombre": "KLX Energy Services",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "wireline, perforación direccional, completación",
+  "sede": "Estados Unidos",
+  "web": "https://klx.com",
+  "empleo_url": "https://career4.successfactors.com/career?company=klxenergys",
+  "ats": "successfactors",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": ""
+ },
+ {
+  "nombre": "Pason Systems",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "instrumentación de perforación, análisis de gas, datos de pozo",
+  "sede": "Canadá",
+  "web": "https://pason.com",
+  "empleo_url": "https://pason.com/careers/",
+  "ats": "ukg",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "UKG Pro según agregadores; no confirmado."
+ },
+ {
+  "nombre": "Petrolink",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "transmisión de datos de pozo en tiempo real (WITSML), geonavegación",
+  "sede": "Reino Unido",
+  "web": "https://www.petrolink.com",
+  "empleo_url": "https://www.petrolink.com/careers/",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": ""
+ },
+ {
+  "nombre": "Phoenix Technology Services",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "MWD/LWD, perforación direccional",
+  "sede": "Canadá",
+  "web": "https://www.phxtech.com",
+  "empleo_url": "https://www.phxtech.com/careers-usa",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "También https://www.phxtech.com/careers-cdn (Canadá)."
+ },
+ {
+  "nombre": "Ranger Energy Services",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "wireline, servicios de pozo",
+  "sede": "Estados Unidos",
+  "web": "https://www.rangerenergy.com",
+  "empleo_url": "https://jobs.dayforcehcm.com/en-US/ranger/CANDIDATEPORTAL",
+  "ats": "dayforce",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": ""
+ },
+ {
+  "nombre": "ROGII",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "software de geonavegación (StarSteer), interpretación de registros",
+  "sede": "Estados Unidos",
+  "web": "https://rogii.com",
+  "empleo_url": "https://rogii.bamboohr.com/careers",
+  "ats": "otro",
+  "ats_param": {
+   "plataforma": "bamboohr",
+   "empresa": "rogii"
+  },
+  "verificado": true,
+  "vacantes_api": 6,
+  "nota": ""
+ },
+ {
   "nombre": "Scientific Drilling",
   "categoria": "Registros de pozo y petrofísica",
   "especialidades": "registros; navegación de pozos",
@@ -1603,6 +2724,61 @@
   "nota": "UKG Ready (saashr); su API JSON respondió total=10. También enlaza scientificdrilling.applicantpool.com."
  },
  {
+  "nombre": "Stratum Reservoir (ex Weatherford Labs)",
+  "categoria": "Registros de pozo y petrofísica",
+  "especialidades": "análisis de núcleos, petrofísica, geoquímica, PVT",
+  "sede": "Estados Unidos / Noruega",
+  "web": "https://www.stratumreservoir.com",
+  "empleo_url": "https://www.stratumreservoir.com/careers/",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Postulación por correo careers@; sin ATS."
+ },
+ {
+  "nombre": "Abraj Energy Services",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación y servicios de pozo (Omán)",
+  "sede": "Omán",
+  "web": "https://www.abrajenergy.com",
+  "empleo_url": "https://www.abrajenergy.com/careers",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": ""
+ },
+ {
+  "nombre": "ADES Holding",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación costa afuera y terrestre (Medio Oriente, Egipto)",
+  "sede": "Arabia Saudita",
+  "web": "https://www.adesgroup.com",
+  "empleo_url": "https://epgv.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
+  "ats": "oracle",
+  "ats_param": {
+   "host": "epgv.fa.em3.oraclecloud.com",
+   "site": "CX_2001"
+  },
+  "verificado": true,
+  "vacantes_api": 35,
+  "nota": "Poca geociencia; mayormente perforación."
+ },
+ {
+  "nombre": "Arabian Drilling Company",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación terrestre y costa afuera",
+  "sede": "Arabia Saudita",
+  "web": "https://www.arabdrill.com",
+  "empleo_url": "https://jobs.arabdrill.com/",
+  "ats": "successfactors",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "SAP SuccessFactors (company=arabiandriP)."
+ },
+ {
   "nombre": "Baker Hughes",
   "categoria": "Servicios integrados",
   "especialidades": "registros de pozo; petrofísica; fibra óptica",
@@ -1618,6 +2794,22 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Front Phenom (careers.bakerhughes.com) sobre Workday; el tenant existe, pero la API del sitio BakerHughes responde con un bloqueo antibots o 429 desde esta IP. Nombre del sitio sin confirmar."
+ },
+ {
+  "nombre": "Calfrac Well Services",
+  "categoria": "Servicios integrados",
+  "especialidades": "fracturamiento, tubería flexible, cementación",
+  "sede": "Canadá",
+  "web": "https://calfrac.com",
+  "empleo_url": "https://talent.calfrac.com/en/sites/Calfrac/jobs",
+  "ats": "oracle",
+  "ats_param": {
+   "host": "eknc.fa.us2.oraclecloud.com",
+   "site": "CX_1"
+  },
+  "verificado": true,
+  "vacantes_api": 37,
+  "nota": "Relevancia geocientífica baja (estimulación)."
  },
  {
   "nombre": "China Oilfield Services (COSL)",
@@ -1652,6 +2844,21 @@
   "nota": "API Workday respondió (total 68)."
  },
  {
+  "nombre": "Cotemar",
+  "categoria": "Servicios integrados",
+  "especialidades": "servicios costa afuera, mantenimiento de pozos, embarcaciones (contratista Pemex)",
+  "sede": "México",
+  "web": "https://cotemar.com.mx",
+  "empleo_url": "https://bolsadetrabajo.cotemar.com.mx/Bolsa/login.aspx",
+  "ats": "otro",
+  "ats_param": {
+   "plataforma": "sap_btp"
+  },
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Bolsa propia sobre SAP BTP; requiere registro."
+ },
+ {
   "nombre": "Expro",
   "categoria": "Servicios integrados",
   "especialidades": "pruebas de pozo; wireline",
@@ -1667,6 +2874,45 @@
   "nota": "SuccessFactors enlazado desde expro.com/careers; sin API pública probada."
  },
  {
+  "nombre": "Grupo Diavaz",
+  "categoria": "Servicios integrados",
+  "especialidades": "servicios costa afuera, buceo, producción (contratista Pemex)",
+  "sede": "México",
+  "web": "https://www.diavaz.com",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sin bolsa en línea localizada; sitio bloquea curl."
+ },
+ {
+  "nombre": "Grupo R",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación costa afuera (plataformas semisumergibles y autoelevables)",
+  "sede": "México",
+  "web": "https://www.grupor.com.mx",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Dominio tomado de directorio (Rigzone); no respondió."
+ },
+ {
+  "nombre": "GSM Bronco",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación y servicios de pozo",
+  "sede": "México",
+  "web": "",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "No se encontró sitio ni bolsa."
+ },
+ {
   "nombre": "Halliburton",
   "categoria": "Servicios integrados",
   "especialidades": "registros de pozo; Landmark; DAS; petrofísica",
@@ -1678,6 +2924,188 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "Portal propio con backend SAP SuccessFactors (company=HALprod, career4). Sin API pública probada."
+ },
+ {
+  "nombre": "Helmerich & Payne (H&P)",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación, geonavegación remota, automatización; dueña de KCA Deutag",
+  "sede": "Estados Unidos",
+  "web": "https://www.helmerichpayne.com",
+  "empleo_url": "https://hpinc.wd5.myworkdayjobs.com/hpinc",
+  "ats": "workday",
+  "ats_param": {
+   "host": "hpinc.wd5.myworkdayjobs.com",
+   "tenant": "hpinc",
+   "site": "hpinc"
+  },
+  "verificado": true,
+  "vacantes_api": 62,
+  "nota": "Adquirió KCA Deutag en ene-2025."
+ },
+ {
+  "nombre": "KCA Deutag (H&P)",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación terrestre y costa afuera, ingeniería de pozos",
+  "sede": "Reino Unido",
+  "web": "https://www.kcadeutag.com",
+  "empleo_url": "https://kcadeutag.easycruit.com/",
+  "ats": "easycruit",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Ahora parte de H&P; vacantes legadas en EasyCruit."
+ },
+ {
+  "nombre": "Nabors Industries",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación, MWD/direccional (Ryan), automatización",
+  "sede": "Bermudas / Estados Unidos",
+  "web": "https://www.nabors.com",
+  "empleo_url": "https://jobs.nabors.com/en/sites/nabors-careers",
+  "ats": "oracle",
+  "ats_param": {
+   "host": "fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1"
+  },
+  "verificado": true,
+  "vacantes_api": 272,
+  "nota": "Portal Oracle con dominio propio jobs.nabors.com; también existe un Taleo legado."
+ },
+ {
+  "nombre": "NESR (National Energy Services Reunited)",
+  "categoria": "Servicios integrados",
+  "especialidades": "servicios integrados MENA: wireline, pruebas de pozo, laboratorio, estimulación",
+  "sede": "Estados Unidos / MENA",
+  "web": "https://www.nesr.com",
+  "empleo_url": "https://www.nesr.com/careers.html",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Formulario propio; sin ATS detectable."
+ },
+ {
+  "nombre": "Nuvoil",
+  "categoria": "Servicios integrados",
+  "especialidades": "servicios integrales de pozos, producción (contratista Pemex)",
+  "sede": "México",
+  "web": "https://nuvoil.com",
+  "empleo_url": "https://careers.nuvoil.com/vacantes-empleo/",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Portal propio con vacantes por región (Poza Rica, Villahermosa, Carmen…)."
+ },
+ {
+  "nombre": "Oceaneering International",
+  "categoria": "Servicios integrados",
+  "especialidades": "ROV, levantamientos submarinos y posicionamiento",
+  "sede": "Estados Unidos",
+  "web": "https://www.oceaneering.com",
+  "empleo_url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+  "ats": "oracle",
+  "ats_param": {
+   "host": "ebfr.fa.us2.oraclecloud.com",
+   "site": "CX_1"
+  },
+  "verificado": true,
+  "vacantes_api": 272,
+  "nota": "Incluye puestos de survey/hidrografía."
+ },
+ {
+  "nombre": "Odfjell Drilling",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación costa afuera, ingeniería de pozos",
+  "sede": "Noruega",
+  "web": "https://www.odfjelldrilling.com",
+  "empleo_url": "https://www.odfjelldrilling.com/career/",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Vacantes en su propio sitio; Odfjell Technology publica en odfjelltechnology.com."
+ },
+ {
+  "nombre": "Opex Perforadora",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación marina y terrestre (contratista Pemex)",
+  "sede": "México",
+  "web": "https://opex.mx",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sin página de empleo localizada."
+ },
+ {
+  "nombre": "Patterson-UTI",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación, MWD/direccional, wireline (ex NexTier), geonavegación",
+  "sede": "Estados Unidos",
+  "web": "https://patenergy.com",
+  "empleo_url": "https://patenergy.com/jobs#en/sites/CX",
+  "ats": "oracle",
+  "ats_param": {
+   "host": "fa-elpm-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX"
+  },
+  "verificado": true,
+  "vacantes_api": 188,
+  "nota": ""
+ },
+ {
+  "nombre": "Perforadora Central",
+  "categoria": "Servicios integrados",
+  "especialidades": "perforación costa afuera (autoelevables, contratista Pemex)",
+  "sede": "México",
+  "web": "https://central.com.mx",
+  "empleo_url": "",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Dominio tomado de directorio; respondió con error 500."
+ },
+ {
+  "nombre": "Petrofac",
+  "categoria": "Servicios integrados",
+  "especialidades": "EPC y operación de pozos/yacimientos",
+  "sede": "Reino Unido",
+  "web": "https://www.petrofac.com",
+  "empleo_url": "https://petrofac.referrals.selectminds.com/",
+  "ats": "selectminds",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Oracle SelectMinds (Taleo); empresa en reestructuración."
+ },
+ {
+  "nombre": "Protexa",
+  "categoria": "Servicios integrados",
+  "especialidades": "construcción costa afuera, perforación, servicios petroleros",
+  "sede": "México",
+  "web": "https://protexa.mx",
+  "empleo_url": "https://protexa.mx/unete/",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Formulario de Google; sin ATS."
+ },
+ {
+  "nombre": "Saipem",
+  "categoria": "Servicios integrados",
+  "especialidades": "EPC, perforación costa afuera, levantamientos submarinos",
+  "sede": "Italia",
+  "web": "https://www.saipem.com",
+  "empleo_url": "https://www.saipem.com/en/saipem-people/join-our-company",
+  "ats": "web",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "Sitio bloquea curl (403); ATS no confirmado."
  },
  {
   "nombre": "Sinopec Oilfield Service",
@@ -1724,6 +3152,19 @@
   "verificado": false,
   "vacantes_api": null,
   "nota": "SuccessFactors Career Site Builder (enlace en tq.com/careers); careers.tq.com no respondió a curl (timeout). No confundir con TAQA de Abu Dabi."
+ },
+ {
+  "nombre": "TechnipFMC",
+  "categoria": "Servicios integrados",
+  "especialidades": "subsea, ingeniería, survey de proyectos",
+  "sede": "Reino Unido / Estados Unidos",
+  "web": "https://www.technipfmc.com",
+  "empleo_url": "https://careers.technipfmc.com/",
+  "ats": "successfactors",
+  "ats_param": {},
+  "verificado": false,
+  "vacantes_api": null,
+  "nota": "SAP SuccessFactors (career41.sapsf.com)."
  },
  {
   "nombre": "Weatherford",

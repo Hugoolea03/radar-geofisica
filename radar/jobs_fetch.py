@@ -211,11 +211,22 @@ def wordpress(p):
                    publicada_texto=str(j.get("date", ""))[:10], req_id=str(j.get("id", "")), url=j.get("link", ""))
     yield {"_total": len(d)}
 
+def workable(p):
+    d = req(f"https://apply.workable.com/api/v3/accounts/{p['empresa']}/jobs",
+            {"query": "", "location": [], "department": [], "worktype": [], "remote": []})
+    js = d.get("results") or []
+    for j in js:
+        l = j.get("location") or {}
+        yield dict(puesto=j.get("title", ""), ubicacion=", ".join(x for x in [l.get("city"), l.get("country")] if x),
+                   publicada_texto=str(j.get("published", ""))[:10], req_id=j.get("shortcode", ""),
+                   url=f"https://apply.workable.com/{p['empresa']}/j/{j.get('shortcode', '')}/")
+    yield {"_total": d.get("total", len(js))}
+
 LECTORES = dict(workday=workday, greenhouse=greenhouse, lever=lever, smartrecruiters=smartrecruiters, ashby=ashby,
                 breezy=breezy, recruitee=recruitee, personio=personio, oracle=oracle, teamtailor=teamtailor,
                 bamboohr=bamboohr, rippling=rippling, successfactors=successfactors,
                 ukg_ready=ukg_ready, adp_workforce_now=adp_workforce_now,
-                eightfold=eightfold, wordpress=wordpress)
+                eightfold=eightfold, wordpress=wordpress, workable=workable)
 
 filas, avisos, estado = [], [], []
 try:
