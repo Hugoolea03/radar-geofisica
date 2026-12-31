@@ -6,6 +6,7 @@ import json, sys, time, datetime as dt, urllib.request, urllib.error, urllib.par
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else f"jobs_raw_{dt.date.today()}.json"
 EMP = sys.argv[2] if len(sys.argv) > 2 else "data/empresas.json"
+MODO = sys.argv[3] if len(sys.argv) > 3 else "todo"   # portales | jobspy | todo
 UA = {"User-Agent": "Mozilla/5.0 (geofisica-radar)", "Content-Type": "application/json", "Accept": "application/json"}
 TERMINOS = ["geophysicist", "seismic", "petrophysicist", "geoscientist", "geologist"]
 RELEVANTE = re.compile(r"geophys|seismi|petrophys|geoscien|geolog|reservoir|subsurface|well ?log|wireline|logging|geotherm|"
@@ -30,8 +31,8 @@ def workday(p):
     consultas = [""] if total <= PEQUENA else TERMINOS
     for t in consultas:
         off = 0
-        while off < 200:
-            d = req(base, {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": t}); time.sleep(3)
+        while off < (200 if not t else 60):
+            d = req(base, {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": t}); time.sleep(2)
             js = d.get("jobPostings", [])
             for j in js:
                 yield dict(puesto=j.get("title", ""), ubicacion=j.get("locationsText", ""), publicada_texto=j.get("postedOn", ""),
@@ -233,7 +234,7 @@ try:
     empresas = json.load(open(EMP))
 except Exception as e:
     empresas = []; avisos.append(f"Sin base de empresas ({e})")
-for emp in empresas:
+for emp in (empresas if MODO in ("portales", "todo") else []):
     tipo = emp.get("ats")
     if tipo == "otro": tipo = (emp.get("ats_param") or {}).get("plataforma") or (emp.get("ats_param") or {}).get("tipo")
     if tipo == "adp_workforcenow": tipo = "adp_workforce_now"
@@ -257,6 +258,7 @@ for emp in empresas:
     time.sleep(1)
 
 try:
+    if MODO not in ("jobspy", "todo"): raise ImportError("modo sin JobSpy")
     from jobspy import scrape_jobs
     BUSQUEDAS = ["geophysicist", "seismic processing geophysicist", "seismic imaging", "petrophysicist", "geoscientist machine learning",
                  "graduate geophysicist", "geofísico", "geocientista", "quantitative interpretation geophysicist", "geothermal geoscientist"]
@@ -278,8 +280,8 @@ try:
                                   req_id=g("id"), url=g("job_url_direct") or g("job_url"), fuente=f"JobSpy {g('site')}",
                                   descripcion=g("description")[:1500], nivel_texto=g("job_level"), remoto=g("is_remote")))
             time.sleep(2)
-except ImportError:
-    avisos.append("JobSpy no está instalado: solo portales de empresas")
+except ImportError as e:
+    if MODO != "portales": avisos.append(f"JobSpy no corrió: {e}")
 
 vistos, unicos = set(), []
 for f in filas:

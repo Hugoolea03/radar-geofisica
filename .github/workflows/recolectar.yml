@@ -12,24 +12,35 @@ concurrency:
 jobs:
   recolectar:
     runs-on: ubuntu-latest
-    timeout-minutes: 110
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [papers, portales, jobspy]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
+      - name: Instalar JobSpy
+        if: matrix.parte == 'jobspy'
+        run: pip install -r requirements.txt
       - name: Papers (OpenAlex + arXiv)
-        if: github.event.schedule != '10 13 * * *'
+        if: matrix.parte == 'papers' && github.event.schedule != '10 13 * * *'
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python radar/papers_fetch.py 3 data/papers/latest.json || echo "papers falló"
-      - name: Vacantes (portales de empresas + JobSpy)
-        run: python radar/jobs_fetch.py data/vacantes/latest.json || echo "vacantes falló"
+      - name: Vacantes de portales de empresas
+        if: matrix.parte == 'portales'
+        run: timeout 85m python radar/jobs_fetch.py data/vacantes/portales.json data/empresas.json portales || echo "portales falló"
+      - name: Vacantes de JobSpy (LinkedIn, Indeed, Glassdoor)
+        if: matrix.parte == 'jobspy'
+        run: timeout 85m python radar/jobs_fetch.py data/vacantes/jobspy.json data/empresas.json jobspy || echo "jobspy falló"
       - name: Guardar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || git commit -m "datos $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "datos ${{ matrix.parte }} $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*7)); done
