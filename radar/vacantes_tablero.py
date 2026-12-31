@@ -35,6 +35,13 @@ GEOLOGIA = re.compile(r"geolog|hydrogeo|geotech|mining|\bmine\b|\bore\b|mineral|
 ENTRADA = re.compile(r"intern(ship)?\b|trainee|graduate|\bgrad\b|entry|junior|\bjr\.?\b|early career|new grad|apprentice|becari|practicante|"
                      r"recién egresad|egresado|estagi|\b(i|1)\b\s*$|level (i|1)\b|assistant geo", re.I)
 SENIOR = re.compile(r"senior|\bsr\.?\b|lead\b|principal|chief|head of|manager|director|staff\b|expert|advisor|\b(iii|iv|v|3|4)\b\s*$|level (iii|iv|3|4)", re.I)
+# Solo se guardan las vacantes cuyo TÍTULO es de geología o geofísica (los portales traen todos los puestos de la empresa).
+PUESTO_GEO = re.compile(r"geophys|seismi|petrophys|geoscien|geolog|geólog|geofís|geocien|sísmic|petrofís|wireline|well ?log|mud ?log|"
+                        r"logging (engineer|geolog|specialist|analyst|field)|geotherm|magnetotell|gravity|gravim|electromag|\bgpr\b|"
+                        r"interpret|velocity model|depth imag|seismic imag|\bfwi\b|carbon storage|co2 storage|\bccs\b|earth scien|"
+                        r"fib(er|re) optic sens|microseism|explorationist|exploration (geo|manager|lead|advisor|specialist)|hydrogeo|groundwater|"
+                        r"geotech|grade control|sedimentolog|stratigraph|hidrogeól|geotécn|geoquím|geochem|mineralog|petrolog|paleontolog|"
+                        r"biostrat|core analys|subsurface|geomodel|geostatist|reservoir (geo|model|charact)|seismolog|volcanolog|exploración", re.I)
 PATROCINA = re.compile(r"visa sponsorship (is |will be )?(available|provided|offered)|will sponsor|sponsorship (is )?available|we (can|will) sponsor|"
                        r"relocation and visa|visa support", re.I)
 RESTRINGE = re.compile(r"no (visa )?sponsorship|not (be )?(able|eligible) to sponsor|without (the need for )?(visa )?sponsorship|unable to sponsor|"
@@ -51,17 +58,26 @@ PAISES = {
                "France": ["france", "francia", "paris", "massy", "pau"], "Netherlands": ["netherlands", "países bajos", "the hague", "amsterdam", "delft"],
                "Germany": ["germany", "alemania"], "Spain": ["spain", "españa", "madrid"], "Italy": ["italy", "italia"], "Denmark": ["denmark"],
                "Ireland": ["ireland"], "Poland": ["poland"], "Sweden": ["sweden"], "Finland": ["finland"], "Portugal": ["portugal"], "Switzerland": ["switzerland"],
-               "Austria": ["austria"], "Belgium": ["belgium"], "Romania": ["romania"], "Turkey": ["turkey", "türkiye"], "Kazakhstan": ["kazakhstan"]},
+               "Austria": ["austria"], "Belgium": ["belgium"], "Romania": ["romania"], "Bulgaria": ["bulgaria"], "Greece": ["greece"], "Azerbaijan": ["azerbaijan", "baku"], "Turkey": ["turkey", "türkiye"], "Kazakhstan": ["kazakhstan"]},
     "Medio Oriente y África": {"Saudi Arabia": ["saudi", "dhahran", "riyadh", "khobar", "dammam", "jeddah"], "United Arab Emirates": ["united arab emirates", "uae", "abu dhabi", "dubai"],
                                "Qatar": ["qatar", "doha"], "Kuwait": ["kuwait"], "Oman": ["oman", "muscat"], "Bahrain": ["bahrain"], "Iraq": ["iraq"],
                                "Egypt": ["egypt", "cairo"], "Algeria": ["algeria"], "Libya": ["libya", "tripoli"], "Nigeria": ["nigeria", "lagos"], "Angola": ["angola", "luanda"],
                                "South Africa": ["south africa", "johannesburg", "cape town"], "Ghana": ["ghana"], "Namibia": ["namibia"], "Mozambique": ["mozambique"],
-                               "Morocco": ["morocco"], "Kenya": ["kenya"], "Tanzania": ["tanzania"], "Zambia": ["zambia"], "Botswana": ["botswana"], "Israel": ["israel"]},
+                               "Morocco": ["morocco"], "Kenya": ["kenya"], "Tanzania": ["tanzania"], "Zambia": ["zambia"], "Botswana": ["botswana"], "Israel": ["israel"],
+                               "Syria": ["syria"], "Yemen": ["yemen"], "Cyprus": ["cyprus"], "Rwanda": ["rwanda"], "Congo": ["congo"], "Ivory Coast": ["cote d'ivoire", "côte d'ivoire", "ivory coast"],
+                               "Senegal": ["senegal"], "Mauritania": ["mauritania"], "Gabon": ["gabon"], "Equatorial Guinea": ["equatorial guinea"], "Iran": ["iran"], "Jordan": ["jordan"]},
     "Asia-Pacífico": {"Australia": ["australia", "perth", "brisbane", "sydney", "melbourne", "adelaide", "western australia", "queensland", "qld"],
                       "New Zealand": ["new zealand"], "Malaysia": ["malaysia", "kuala lumpur"], "Indonesia": ["indonesia", "jakarta"], "India": ["india", "mumbai", "bangalore", "bengaluru", "dehradun", "pune", "hyderabad"],
                       "Singapore": ["singapore"], "China": ["china", "beijing", "shanghai"], "Japan": ["japan"], "South Korea": ["korea"], "Thailand": ["thailand"],
                       "Vietnam": ["vietnam"], "Philippines": ["philippines"], "Brunei": ["brunei"], "Papua New Guinea": ["papua"], "Pakistan": ["pakistan"], "Mongolia": ["mongolia"]},
 }
+NOMBRES_EEUU = {"alabama", "alaska", "arizona", "arkansas", "california", "colorado", "connecticut", "delaware", "florida", "georgia", "hawaii", "idaho",
+                "illinois", "indiana", "iowa", "kansas", "kentucky", "louisiana", "maine", "maryland", "massachusetts", "michigan", "minnesota", "mississippi",
+                "missouri", "montana", "nebraska", "nevada", "new hampshire", "new jersey", "new mexico", "new york", "north carolina", "north dakota", "ohio",
+                "oklahoma", "oregon", "pennsylvania", "rhode island", "south carolina", "south dakota", "tennessee", "texas", "utah", "vermont", "virginia",
+                "washington", "west virginia", "wisconsin", "wyoming"}
+NOMBRES_CANADA = {"alberta", "british columbia", "manitoba", "new brunswick", "newfoundland and labrador", "nova scotia", "ontario", "quebec", "québec",
+                  "saskatchewan", "yukon", "northwest territories", "nunavut", "prince edward island"}
 ESTADOS_EEUU = {"AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "FL", "GA", "HI", "ID", "IL", "IN", "IA", "KS", "KY", "LA", "ME", "MD", "MA", "MI", "MN", "MS", "MO",
                 "MT", "NE", "NV", "NH", "NJ", "NM", "NY", "NC", "ND", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VT", "VA", "WA", "WV", "WI", "WY", "DC"}
 PROVINCIAS_CANADA = {"AB", "BC", "MB", "NB", "NL", "NS", "ON", "PE", "QC", "SK", "YT", "NT", "NU"}
@@ -87,6 +103,10 @@ def pais_de(ubicacion):
         if ult in ESTADOS_EEUU and len(partes) > 1:
             return "United States"
         if ult in PROVINCIAS_CANADA and len(partes) > 1:
+            return "Canada"
+        if len(partes) > 1 and ult.lower() in NOMBRES_EEUU and "tbilisi" not in u:
+            return "United States"
+        if len(partes) > 1 and ult.lower() in NOMBRES_CANADA:
             return "Canada"
     for region, ps in PAISES.items():
         for pais, claves in ps.items():
@@ -230,10 +250,10 @@ def correr(carpeta="data/vacantes", hoy=None):
     nuevas, vistos = [], set()
     for j in crudas:
         f = fila(j, hoy)
-        if f["id"] in vistos or not f["puesto"]:
+        if f["id"] in vistos or not f["puesto"] or not PUESTO_GEO.search(f["puesto"]):
             continue
         vistos.add(f["id"]); nuevas.append(f)
-    previas = leer(os.path.join(carpeta, "tablero.json"), {}).get("rows", [])
+    previas = [f for f in leer(os.path.join(carpeta, "tablero.json"), {}).get("rows", []) if PUESTO_GEO.search(f.get("puesto", ""))]
     filas = fusionar(previas, nuevas, portales_ok, hoy)
     ahora = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     json.dump({"generado": ahora, "rows": filas}, open(os.path.join(carpeta, "tablero.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

@@ -1,9 +1,9 @@
 {
  "rows": [
   {
-   "fecha": "2026-12-31T10:57:00+00:00",
-   "abiertas": 1163,
-   "nuevas": 1163,
+   "fecha": "2026-12-31T13:59:44+00:00",
+   "abiertas": 478,
+   "nuevas": 478,
    "cerradas_hoy": 0,
    "portales": "58 de 69 leídos",
    "recoleccion": "jobspy-geofisica.json 2026-12-31T10:42; jobspy-geologia.json 2026-12-31T10:43; portales.json 2026-12-31T10:56",

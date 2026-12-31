@@ -76,5 +76,18 @@ class Pruebas(unittest.TestCase):
             emp = json.load(open(os.path.join(car, "empresas_tablero.json")))["rows"][0]
             self.assertEqual((emp["portal"], emp["abiertas"]), ("Leído", 1))
 
+    def test_solo_puestos_de_geociencias(self):
+        for p in ["Geophysicist", "Senior Explorationist", "Environmental Geoscientist", "Hydrogeologist II", "Petrophysicist", "Geotechnical Engineer"]:
+            self.assertTrue(V.PUESTO_GEO.search(p), p)
+        for p in ["3rd Assistant Engineer Marine", "Heavy Duty Mechanic", "Product Owner", "Reservoir Engineer", "Assistant Driller"]:
+            self.assertFalse(V.PUESTO_GEO.search(p), p)
+
+    def test_estados_con_nombre_completo(self):
+        self.assertEqual(V.pais_de("Deer Park, Texas"), "United States")
+        self.assertEqual(V.pais_de("Mississauga, Ontario"), "Canada")
+        self.assertEqual(V.pais_de("Bourgas, Bulgaria"), "Bulgaria")
+        self.assertEqual(V.pais_de("Tbilisi, Georgia"), "")
+
+
 if __name__ == "__main__":
     unittest.main()
