@@ -1,1 +1,5 @@
 __pycache__/
+data/vacantes/portales.json
+data/vacantes/jobspy*.json
+data/vacantes/latest.json
+docs/

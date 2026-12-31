@@ -1,15 +1,10 @@
 # Radar de geofísica
 
-Recolectores automáticos para dos tableros:
+Recolector de **vacantes de geología y geofísica** de todo el mundo, cada 2 días.
 
-- **Papers de geofísica** (`data/papers/latest.json`): OpenAlex (subcampo Geophysics y búsquedas por palabra clave; cubre casi todas las revistas, EarthArXiv y ESS Open Archive) y arXiv `physics.geo-ph`. Últimos 3 días, con abstract.
-- **Vacantes de geofísica y geociencias** (`data/vacantes/latest.json`): los portales de empleo de las empresas de `data/empresas.json` (Workday, Greenhouse, Lever, SmartRecruiters, Oracle, SuccessFactors RSS, Eightfold, BambooHR, ADP, UKG, Teamtailor, Personio, Breezy y otros) y [JobSpy](https://github.com/speedyapply/JobSpy) (LinkedIn, Indeed, Glassdoor) en 18 países.
-- **Revistas** (`data/revistas.json`): catálogo de 273 revistas de geofísica (SJR Geophysics, Google Scholar Metrics, sociedades y OpenAlex). Todo lo que publican las de enfoque principal entra cada día.
-- **Empresas** (`data/empresas.json`): base de empresas del perfil con su portal de empleo verificado. `radar/unir_empresas.py` la regenera.
-- **Tareas** (`tareas/*.md`): instrucciones que siguen las tareas de Claude en la nube.
+- `radar/jobs_fetch.py`: los portales de empleo de las empresas de `data/empresas.json` (Workday, Greenhouse, Lever, SmartRecruiters, Oracle, SuccessFactors RSS, Eightfold, BambooHR, ADP, UKG, Teamtailor, Personio, Breezy y otros) y [JobSpy](https://github.com/speedyapply/JobSpy) (LinkedIn, Indeed, Glassdoor) con términos de geofísica y de geología en 27 lugares.
+- `radar/vacantes_tablero.py`: une cada corrida con la anterior y clasifica con reglas (disciplina, tipo de puesto, nivel, país, región y si el anuncio menciona patrocinio de visa). Marca como cerradas las que desaparecen de su portal o que JobSpy deja de ver en 3 corridas, y borra las cerradas a los 45 días. No guarda el texto de los anuncios.
+- `data/vacantes/tablero.json`, `empresas_tablero.json` y `corridas.json`: lo que lee el dashboard.
+- `.github/workflows/recolectar.yml`: cada 2 días a las 01:10 UTC.
 
-GitHub Actions corre `radar/*.py` a las 01:10 y 13:10 UTC y guarda los JSON aquí. Una tarea de Claude en la nube los lee, filtra, clasifica, resume en español y publica en los tableros.
-
-Opcional: un secreto `OPENALEX_API_KEY` (gratis en openalex.org) da más cuota a OpenAlex.
-
-Los datos vienen de fuentes públicas; los textos de vacantes y abstracts pertenecen a sus autores.
+Los papers se movieron a un repo privado. Los datos vienen de fuentes públicas; los anuncios pertenecen a sus autores.

@@ -6,12 +6,14 @@ import json, os, sys, time, datetime as dt, urllib.request, urllib.error, urllib
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else f"jobs_raw_{dt.date.today()}.json"
 EMP = sys.argv[2] if len(sys.argv) > 2 else "data/empresas.json"
-MODO = sys.argv[3] if len(sys.argv) > 3 else "todo"   # portales | jobspy | todo
+MODO = sys.argv[3] if len(sys.argv) > 3 else "todo"   # portales | jobspy-geofisica | jobspy-geologia | todo
 UA = {"User-Agent": "Mozilla/5.0 (geofisica-radar)", "Content-Type": "application/json", "Accept": "application/json"}
-TERMINOS = ["geophysicist", "seismic", "petrophysicist", "geoscientist", "geologist"]
+TERMINOS = ["geophysicist", "seismic", "petrophysicist", "geoscientist", "geologist", "hydrogeologist", "geotechnical"]
 RELEVANTE = re.compile(r"geophys|seismi|petrophys|geoscien|geolog|reservoir|subsurface|well ?log|wireline|logging|geotherm|"
                        r"magnetotell|gravity|gravim|hydrograph|interpret|velocity|inversion|fwi|imaging|carbon storage|\bccs\b|"
-                       r"geodata|earth scien|das\b|fib(er|re) optic|microseism|survey|exploration|geofís|geocien|sísmic|petrofís", re.I)
+                       r"geodata|earth scien|das\b|fib(er|re) optic|microseism|survey|exploration|geofís|geocien|sísmic|petrofís|"
+                       r"hydrogeo|groundwater|geotech|mining|\bmine\b|mineral|\bore\b|resource geolog|grade control|sedimentolog|"
+                       r"stratigraph|structural geolog|geólog|geolog|hidrogeól|geotécn|minería", re.I)
 PEQUENA = 80  # empresas con pocas vacantes: se guardan todas y la tarea de Claude decide
 
 def req(url, data=None, intentos=4, raw=False):
@@ -258,16 +260,24 @@ for emp in (empresas if MODO in ("portales", "todo") else []):
     time.sleep(1)
 
 try:
-    if MODO not in ("jobspy", "todo"): raise ImportError("modo sin JobSpy")
+    if MODO not in ("jobspy-geofisica", "jobspy-geologia", "todo"): raise ImportError("modo sin JobSpy")
     from jobspy import scrape_jobs
-    BUSQUEDAS = ["geophysicist", "seismic processing geophysicist", "seismic imaging", "petrophysicist", "geoscientist machine learning",
+    GEOFISICA = ["geophysicist", "seismic processing geophysicist", "seismic imaging", "petrophysicist", "geoscientist machine learning",
                  "graduate geophysicist", "geofísico", "geocientista", "quantitative interpretation geophysicist", "geothermal geoscientist"]
-    PAISES = [("USA", "Houston, TX"), ("UK", "United Kingdom"), ("Mexico", "Mexico"), ("Brazil", "Brazil"), ("Canada", "Canada"),
+    GEOLOGIA = ["geologist", "exploration geologist", "mining geologist", "hydrogeologist", "engineering geologist",
+                "graduate geologist", "geólogo", "geólogo de exploración", "resource geologist", "environmental geologist"]
+    BUSQUEDAS = GEOFISICA if MODO == "jobspy-geofisica" else GEOLOGIA if MODO == "jobspy-geologia" else GEOFISICA + GEOLOGIA
+    PAISES = [("USA", "Houston, TX"), ("USA", "Denver, CO"), ("UK", "United Kingdom"), ("Mexico", "Mexico"), ("Brazil", "Brazil"), ("Canada", "Canada"),
               ("Norway", "Norway"), ("France", "France"), ("Netherlands", "Netherlands"), ("Saudi Arabia", "Saudi Arabia"),
               ("United Arab Emirates", "United Arab Emirates"), ("Malaysia", "Malaysia"), ("Australia", "Australia"), ("India", "India"),
-              ("Indonesia", "Indonesia"), ("Germany", "Germany"), ("Colombia", "Colombia"), ("Qatar", "Qatar"), ("Singapore", "Singapore")]
+              ("Indonesia", "Indonesia"), ("Germany", "Germany"), ("Colombia", "Colombia"), ("Qatar", "Qatar"), ("Singapore", "Singapore"),
+              ("Chile", "Chile"), ("Peru", "Peru"), ("Argentina", "Argentina"), ("South Africa", "South Africa"), ("Oman", "Oman"),
+              ("Kuwait", "Kuwait"), ("Spain", "Spain"), ("New Zealand", "New Zealand")]
+    limite = time.time() + 60 * float(os.environ.get("JOBSPY_MINUTOS", "75"))
     for termino in BUSQUEDAS:
         for pais, lugar in PAISES:
+            if time.time() > limite:
+                avisos.append(f"JobSpy se detuvo por tiempo antes de {termino}/{pais}"); break
             try:
                 df = scrape_jobs(site_name=["indeed", "linkedin", "glassdoor"], search_term=termino, location=lugar, country_indeed=pais,
                                  results_wanted=15, hours_old=96, description_format="markdown", verbose=0)

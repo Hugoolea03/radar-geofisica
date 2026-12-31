@@ -1,46 +1,65 @@
-name: Recolectar papers y vacantes
+name: Vacantes cada 2 días
 on:
   schedule:
-    - cron: "10 1 * * *"    # 4:10 Arabia Saudita: papers + vacantes
-    - cron: "10 13 * * *"   # 16:10 Arabia Saudita: vacantes
+    - cron: "10 1 */2 * *"   # 01:10 UTC (04:10 en Arabia Saudita), días impares del mes
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: recolectar
+  group: vacantes
   cancel-in-progress: false
 jobs:
   recolectar:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        parte: [papers, portales, jobspy]
+        parte: [portales, jobspy-geofisica, jobspy-geologia]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Instalar JobSpy
-        if: matrix.parte == 'jobspy'
+        if: startsWith(matrix.parte, 'jobspy')
         run: pip install -r requirements.txt
-      - name: Papers (OpenAlex + arXiv)
-        if: matrix.parte == 'papers' && github.event.schedule != '10 13 * * *'
-        env:
-          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: python radar/papers_fetch.py 3 data/papers/latest.json || echo "papers falló"
-      - name: Vacantes de portales de empresas
-        if: matrix.parte == 'portales'
-        run: timeout 85m python radar/jobs_fetch.py data/vacantes/portales.json data/empresas.json portales || echo "portales falló"
-      - name: Vacantes de JobSpy (LinkedIn, Indeed, Glassdoor)
-        if: matrix.parte == 'jobspy'
-        run: timeout 85m python radar/jobs_fetch.py data/vacantes/jobspy.json data/empresas.json jobspy || echo "jobspy falló"
-      - name: Guardar
+      - name: Recolectar
+        run: |
+          mkdir -p salida
+          timeout 85m python radar/jobs_fetch.py "salida/${{ matrix.parte }}.json" data/empresas.json "${{ matrix.parte }}" || echo "${{ matrix.parte }} falló"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.parte }}
+          path: salida/
+          if-no-files-found: warn
+          retention-days: 3
+  tablero:
+    needs: recolectar
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          path: salida
+          merge-multiple: true
+      - name: Pruebas
+        run: python -m unittest discover -s tests -q
+      - name: Clasificar y unir con la corrida anterior
+        run: |
+          mkdir -p data/vacantes
+          cp salida/*.json data/vacantes/ 2>/dev/null || true
+          python radar/vacantes_tablero.py data/vacantes
+      - name: Guardar (sin el texto de los anuncios)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data/vacantes/tablero.json data/vacantes/empresas_tablero.json data/vacantes/corridas.json
           git diff --cached --quiet && exit 0
-          git commit -m "datos ${{ matrix.parte }} $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -q -m "vacantes $(date -u +%Y-%m-%d)"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*7)); done
