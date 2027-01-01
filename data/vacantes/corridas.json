@@ -1,6 +1,15 @@
 {
  "rows": [
   {
+   "fecha": "2027-01-01T08:57:29+00:00",
+   "abiertas": 527,
+   "nuevas": 63,
+   "cerradas_hoy": 14,
+   "portales": "61 de 69 leídos",
+   "recoleccion": "jobspy-geofisica.json 2027-01-01T08:38; jobspy-geologia.json 2027-01-01T08:39; portales.json 2027-01-01T08:57",
+   "avisos": 0
+  },
+  {
    "fecha": "2026-12-31T13:59:44+00:00",
    "abiertas": 478,
    "nuevas": 478,
